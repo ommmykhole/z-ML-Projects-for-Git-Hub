@@ -1,0 +1,12 @@
+﻿fastapi
+uvicorn
+python-multipart
+pandas
+duckdb
+pyarrow
+openpyxl
+plotly
+pydantic
+python-dotenv
+groq
+requests

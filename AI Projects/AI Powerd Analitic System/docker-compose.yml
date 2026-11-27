@@ -1,0 +1,22 @@
+services:
+  backend:
+    build: ./backend
+    container_name: shivnetra-analytics-backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - ./backend/.env
+    volumes:
+      - ./backend/workspace:/app/workspace
+    restart: unless-stopped
+
+  frontend:
+    build: ./frontend
+    container_name: shivnetra-analytics-frontend
+    ports:
+      - "8501:8501"
+    environment:
+      - API_BASE_URL=http://backend:8000
+    depends_on:
+      - backend
+    restart: unless-stopped
