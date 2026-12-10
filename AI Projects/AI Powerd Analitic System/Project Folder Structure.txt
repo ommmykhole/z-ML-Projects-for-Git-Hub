@@ -1,0 +1,22 @@
+shivnetra-ai-analyst/
+├── backend/
+│   ├── app/
+│   │   ├── main.py              # FastAPI app ani routes (/upload, /gsheet, /ask)
+│   │   ├── config.py            # Gemini API key, workspace paths, settings
+│   │   ├── schemas.py           # Pydantic models (QueryPlan, AutoInsights, Response)
+│   │   └── services/
+│   │       ├── ingestion.py     # CSV, Excel, Google Sheet loader + column cleaner
+│   │       ├── profiler.py      # DuckDB SUMMARIZE + schema metadata extractor
+│   │       ├── llm_engine.py    # Gemini API calls (Auto-insights, SQL planner, Answer writer)
+│   │       ├── query_runner.py  # Safe DuckDB SQL executor + 1-step auto-retry logic
+│   │       └── chart_builder.py # Generic Plotly JSON generator
+│   ├── workspace/               # Temporary session folders (data.parquet + profile.json)
+│   ├── requirements.txt
+│   └── Dockerfile
+├── frontend/
+│   ├── app.py                   # Streamlit multi-tab UI (Insights Dashboard + AI Chat)
+│   ├── api_client.py            # FastAPI sobat bolnyasathi helper functions
+│   ├── requirements.txt
+│   └── Dockerfile
+├── .env                         # GEMINI_API_KEY
+└── docker-compose.yml           # Backend + Frontend orchestration
