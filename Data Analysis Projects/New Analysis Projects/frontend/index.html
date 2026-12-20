@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RetailPulse • 2027 Analytics Dashboard</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      background-color: #06070d;
+      color: #f3f4f6;
+      font-family: 'Inter', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Aurora Ambient Background Glow (Video Style) */
+    .aurora-bg {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background:
+        radial-gradient(60% 45% at 30% 0%, rgba(99, 102, 241, 0.28) 0%, rgba(99, 102, 241, 0) 65%),
+        radial-gradient(45% 40% at 80% 5%, rgba(6, 182, 212, 0.22) 0%, rgba(6, 182, 212, 0) 60%),
+        radial-gradient(40% 35% at 70% 90%, rgba(168, 85, 247, 0.14) 0%, rgba(168, 85, 247, 0) 65%),
+        #06070d;
+    }
+
+    /* Frosted Glass Cards */
+    .glass-card {
+      background: linear-gradient(160deg, rgba(22, 25, 42, 0.72) 0%, rgba(12, 14, 25, 0.85) 100%);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow:
+        0 12px 32px -10px rgba(0, 0, 0, 0.7),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.08);
+      border-radius: 18px;
+      transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .glass-card:hover {
+      border-color: rgba(139, 92, 246, 0.35);
+      box-shadow:
+        0 18px 40px -12px rgba(0, 0, 0, 0.85),
+        0 0 24px -6px rgba(99, 102, 241, 0.22),
+        inset 0 1px 0 0 rgba(255, 255, 255, 0.14);
+    }
+
+    /* Sidebar Glass */
+    .glass-sidebar {
+      background: rgba(10, 12, 22, 0.82);
+      backdrop-filter: blur(26px);
+      border-right: 1px solid rgba(255, 255, 255, 0.07);
+    }
+
+    /* Active Nav Item */
+    .nav-item {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      color: #9ca3af;
+      transition: all 0.2s ease;
+    }
+    .nav-item:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .nav-item.active {
+      color: #ffffff;
+      background: linear-gradient(90deg, rgba(99, 102, 241, 0.24) 0%, rgba(139, 92, 246, 0.08) 100%);
+      border: 1px solid rgba(139, 92, 246, 0.32);
+      box-shadow: 0 0 20px -5px rgba(99, 102, 241, 0.35);
+    }
+    .nav-item.active::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 20%;
+      height: 60%;
+      width: 3px;
+      border-radius: 0 4px 4px 0;
+      background: linear-gradient(180deg, #38bdf8, #8b5cf6);
+    }
+
+    /* Staggered Reveal Animation (Page Switch) */
+    @keyframes glassReveal {
+      0% { opacity: 0; transform: translateY(16px) scale(0.985); filter: blur(6px); }
+      100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+    }
+    .reveal {
+      opacity: 0;
+      animation: glassReveal 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+    .delay-1 { animation-delay: 0.04s; }
+    .delay-2 { animation-delay: 0.09s; }
+    .delay-3 { animation-delay: 0.14s; }
+    .delay-4 { animation-delay: 0.19s; }
+    .delay-5 { animation-delay: 0.24s; }
+    .delay-6 { animation-delay: 0.29s; }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #06070d; }
+    ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.15); border-radius: 99px; }
+
+    /* Glass Select Dropdowns */
+    .glass-select {
+      background: rgba(15, 18, 32, 0.75);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      color: #e5e7eb;
+      border-radius: 10px;
+      padding: 7px 12px;
+      font-size: 0.8rem;
+      outline: none;
+      backdrop-filter: blur(12px);
+      transition: border-color 0.2s;
+    }
+    .glass-select:focus, .glass-select:hover {
+      border-color: rgba(139, 92, 246, 0.55);
+    }
+  </style>
+</head>
+<body class="min-h-screen flex">
+  <div class="aurora-bg"></div>
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="glass-sidebar w-64 shrink-0 hidden lg:flex flex-col justify-between p-5 sticky top-0 h-screen">
+    <div>
+      <!-- Brand Logo -->
+      <div class="flex items-center justify-between mb-6">
+        <div class="flex items-center gap-2.5">
+          <div class="w-8 h-8 rounded-xl bg-gradient-to-br from-indigo-500 via-purple-500 to-cyan-400 flex items-center justify-center shadow-lg shadow-indigo-500/30">
+            <i data-lucide="sparkles" class="w-4 h-4 text-white"></i>
+          </div>
+          <span class="font-bold text-white tracking-tight text-base">RetailPulse</span>
+        </div>
+        <span class="text-[10px] font-semibold px-2 py-0.5 rounded-md bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
+          v2.0
+        </span>
+      </div>
+
+      <!-- Fake Search Bar (Aesthetic Match) -->
+      <div class="relative mb-6">
+        <i data-lucide="search" class="w-3.5 h-3.5 text-gray-500 absolute left-3 top-1/2 -translate-y-1/2"></i>
+        <input type="text" placeholder="Quick search..." readonly
+          class="w-full bg-white/[0.03] border border-white/[0.07] rounded-xl pl-9 pr-3 py-2 text-xs text-gray-400 focus:outline-none cursor-default" />
+      </div>
+
+      <!-- Navigation Section -->
+      <p class="text-[10px] uppercase tracking-widest text-gray-500 font-semibold px-3 mb-2">Analytics</p>
+      <nav class="space-y-1.5">
+        <button id="nav-page1" onclick="switchPage('page1')" class="nav-item active">
+          <i data-lucide="layout-dashboard" class="w-4 h-4"></i>
+          <span>Executive Sales</span>
+        </button>
+        <button id="nav-page2" onclick="switchPage('page2')" class="nav-item">
+          <i data-lucide="activity" class="w-4 h-4"></i>
+          <span>Pricing & Demand</span>
+        </button>
+        <button id="nav-page3" onclick="switchPage('page3')" class="nav-item">
+          <i data-lucide="zap" class="w-4 h-4"></i>
+          <span>Recommendations</span>
+          <span class="ml-auto text-[10px] font-bold px-1.5 py-0.5 rounded-full bg-pink-500/20 text-pink-400">5</span>
+        </button>
+      </nav>
+
+      <!-- Stack Info -->
+      <p class="text-[10px] uppercase tracking-widest text-gray-500 font-semibold px-3 mt-7 mb-2">Engine</p>
+      <div class="px-3 py-2.5 rounded-xl bg-white/[0.02] border border-white/[0.05] text-xs text-gray-400 space-y-1.5">
+        <div class="flex items-center justify-between">
+          <span>SQL Engine</span>
+          <span class="text-cyan-400 font-medium">DuckDB</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span>API Backend</span>
+          <span class="text-emerald-400 font-medium">FastAPI</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span>Records</span>
+          <span class="text-indigo-300 font-medium">73,000</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Profile Card -->
+    <div class="flex items-center gap-3 p-2.5 rounded-xl bg-white/[0.03] border border-white/[0.07]">
+      <div class="w-9 h-9 rounded-full bg-gradient-to-tr from-violet-600 to-cyan-400 flex items-center justify-center font-bold text-xs text-white">
+        KD
+      </div>
+      <div class="min-w-0">
+        <p class="text-xs font-semibold text-white truncate">Om Khole</p>
+        <p class="text-[11px] text-gray-400 truncate">Data Analyst</p>
+      </div>
+      <div class="ml-auto w-2 h-2 rounded-full bg-emerald-400 shadow-[0_0_8px_#34d399]"></div>
+    </div>
+  </aside>
+
+  <!-- MAIN CONTENT AREA -->
+  <main class="flex-1 min-w-0 p-4 md:p-7 max-w-[1600px] mx-auto">
+
+    <!-- Top Header & Global Filters -->
+    <header class="flex flex-col xl:flex-row xl:items-center xl:justify-between gap-4 mb-7">
+      <div>
+        <div class="flex items-center gap-2">
+          <h1 id="pageTitle" class="text-2xl md:text-3xl font-bold text-white tracking-tight">Good to see you, Om</h1>
+        </div>
+        <p id="pageSubtitle" class="text-xs md:text-sm text-gray-400 mt-1">
+          Real-time retail performance, YoY growth & demand intelligence
+        </p>
+      </div>
+
+      <!-- Mobile Tabs -->
+      <div class="flex lg:hidden gap-2 overflow-x-auto pb-1">
+        <button onclick="switchPage('page1')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-indigo-600 text-white">Sales</button>
+        <button onclick="switchPage('page2')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/10 text-gray-300">Pricing</button>
+        <button onclick="switchPage('page3')" class="px-3 py-1.5 rounded-lg text-xs font-semibold bg-white/10 text-gray-300">Insights</button>
+      </div>
+
+      <!-- Filter Pill Bar -->
+      <div class="flex flex-wrap items-center gap-2.5">
+        <select id="yearFilter" class="glass-select">
+          <option value="">All Years (2022–23)</option>
+        </select>
+        <select id="regionFilter" class="glass-select">
+          <option value="All">All Regions</option>
+        </select>
+        <select id="categoryFilter" class="glass-select">
+          <option value="All">All Categories</option>
+        </select>
+        <button onclick="refreshCurrentPage()"
+          class="flex items-center gap-1.5 bg-gradient-to-r from-indigo-500 to-violet-600 hover:from-indigo-400 hover:to-violet-500 text-white text-xs font-semibold px-4 py-2 rounded-xl shadow-lg shadow-indigo-500/25 transition">
+          <i data-lucide="sliders-horizontal" class="w-3.5 h-3.5"></i>
+          Apply
+        </button>
+      </div>
+    </header>
+
+    <!-- ================= PAGE 1: EXECUTIVE SALES ================= -->
+    <section id="page1" class="space-y-6">
+      <!-- 6 Glass KPI Cards -->
+      <div id="kpiGrid" class="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-6 gap-4"></div>
+
+      <!-- Row 1: Main Wide Charts -->
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-5">
+        <div class="glass-card p-5 xl:col-span-7 reveal delay-2">
+          <div id="chartMonthlyTrend" class="h-[340px]"></div>
+        </div>
+        <div class="glass-card p-5 xl:col-span-5 reveal delay-3">
+          <div id="chartCategoryPerf" class="h-[340px]"></div>
+        </div>
+      </div>
+
+      <!-- Row 2: 3 Bento Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="glass-card p-5 reveal delay-4">
+          <div id="chartPriceComp" class="h-[310px]"></div>
+        </div>
+        <div class="glass-card p-5 reveal delay-5">
+          <div id="chartDiscountExtremes" class="h-[310px]"></div>
+        </div>
+        <div class="glass-card p-5 reveal delay-6">
+          <div id="chartSeasonality" class="h-[310px]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PAGE 2: PRICING & DEMAND ================= -->
+    <section id="page2" class="hidden space-y-6">
+      <div class="grid grid-cols-1 xl:grid-cols-12 gap-5">
+        <div class="glass-card p-5 xl:col-span-5 reveal delay-1">
+          <div id="chartRegionRev" class="h-[340px]"></div>
+        </div>
+        <div class="glass-card p-5 xl:col-span-7 reveal delay-2">
+          <div id="chartWeatherHeatmap" class="h-[340px]"></div>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+        <div class="glass-card p-5 reveal delay-3">
+          <div id="chartActualForecast" class="h-[310px]"></div>
+        </div>
+        <div class="glass-card p-5 reveal delay-4">
+          <div id="chartDiscountImpact" class="h-[310px]"></div>
+        </div>
+        <div class="glass-card p-5 reveal delay-5">
+          <div id="chartPriceGap" class="h-[310px]"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PAGE 3: RECOMMENDATIONS ================= -->
+    <section id="page3" class="hidden space-y-5">
+      <div class="glass-card p-5 flex items-center justify-between reveal delay-1">
+        <div>
+          <h2 class="text-lg font-bold text-white flex items-center gap-2">
+            <i data-lucide="sparkles" class="w-5 h-5 text-violet-400"></i>
+            Dynamic Strategy Engine
+          </h2>
+          <p class="text-xs text-gray-400 mt-0.5">
+            Live SQL-backed recommendations calculated directly from your active filter selection.
+          </p>
+        </div>
+        <span class="hidden sm:inline-flex items-center gap-1.5 text-xs font-medium px-3 py-1 rounded-full bg-emerald-500/15 text-emerald-400 border border-emerald-500/30">
+          <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          Live DuckDB Rules
+        </span>
+      </div>
+
+      <div id="recGrid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+    </section>
+
+  </main>
+
+  <script>
+    const API_BASE = "/api";
+    let currentPage = "page1";
+
+    const pageMeta = {
+      page1: {
+        title: "Good to see you, Om",
+        subtitle: "Executive sales overview, YoY trends & category performance"
+      },
+      page2: {
+        title: "Pricing, Weather & Demand",
+        subtitle: "Regional revenue, weather heatmaps, forecast accuracy & price elasticity"
+      },
+      page3: {
+        title: "Business Recommendations",
+        subtitle: "Actionable margin protection & inventory placement strategies"
+      }
+    };
+
+    const glassPlotLayout = (title) => ({
+      title: {
+        text: title,
+        x: 0.01,
+        font: { color: "#F9FAFB", size: 14, family: "Inter, sans-serif", weight: 600 }
+      },
+      paper_bgcolor: "rgba(0,0,0,0)",
+      plot_bgcolor: "rgba(0,0,0,0)",
+      font: { color: "#9CA3AF", size: 11, family: "Inter, sans-serif" },
+      margin: { t: 46, r: 18, b: 44, l: 52 },
+      xaxis: {
+        gridcolor: "rgba(255,255,255,0.05)",
+        zerolinecolor: "rgba(255,255,255,0.08)",
+        tickfont: { color: "#9CA3AF" }
+      },
+      yaxis: {
+        gridcolor: "rgba(255,255,255,0.05)",
+        zerolinecolor: "rgba(255,255,255,0.08)",
+        tickfont: { color: "#9CA3AF" }
+      },
+      hoverlabel: {
+        bgcolor: "#111424",
+        bordercolor: "rgba(139, 92, 246, 0.5)",
+        font: { color: "#FFFFFF", family: "Inter, sans-serif", size: 12 }
+      },
+      legend: { orientation: "h", y: -0.22, font: { color: "#D1D5DB" } }
+    });
+
+    const plotConfig = { responsive: true, displayModeBar: false };
+
+    function getQueryParams() {
+      const year = document.getElementById("yearFilter").value;
+      const region = document.getElementById("regionFilter").value;
+      const category = document.getElementById("categoryFilter").value;
+      const params = new URLSearchParams();
+      if (year) params.append("year", year);
+      if (region) params.append("region", region);
+      if (category) params.append("category", category);
+      return params.toString();
+    }
+
+    async function loadFilters() {
+      const res = await fetch(`${API_BASE}/filters`);
+      const data = await res.json();
+      const ySel = document.getElementById("yearFilter");
+      const rSel = document.getElementById("regionFilter");
+      const cSel = document.getElementById("categoryFilter");
+
+      data.years.forEach(y => ySel.innerHTML += `<option value="${y}">${y}</option>`);
+      data.regions.forEach(r => rSel.innerHTML += `<option value="${r}">${r}</option>`);
+      data.categories.forEach(c => cSel.innerHTML += `<option value="${c}">${c}</option>`);
+    }
+
+    function retriggerAnimations(sectionId) {
+      const el = document.getElementById(sectionId);
+      el.querySelectorAll(".reveal").forEach(card => {
+        card.style.animation = "none";
+        card.offsetHeight; // force reflow
+        card.style.animation = "";
+      });
+    }
+
+    function switchPage(page) {
+      currentPage = page;
+      document.getElementById("pageTitle").textContent = pageMeta[page].title;
+      document.getElementById("pageSubtitle").textContent = pageMeta[page].subtitle;
+
+      ["page1", "page2", "page3"].forEach(p => {
+        document.getElementById(p).classList.toggle("hidden", p !== page);
+        const navBtn = document.getElementById(`nav-${p}`);
+        if (navBtn) navBtn.classList.toggle("active", p === page);
+      });
+
+      retriggerAnimations(page);
+      refreshCurrentPage();
+    }
+
+    function refreshCurrentPage() {
+      if (currentPage === "page1") loadPage1();
+      else if (currentPage === "page2") loadPage2();
+      else loadPage3();
+    }
+
+    // Smooth Counter Animation
+    function animateCounter(el, target, prefix = "", suffix = "", decimals = 0) {
+      const duration = 650;
+      const startTime = performance.now();
+      function update(now) {
+        const progress = Math.min((now - startTime) / duration, 1);
+        const eased = 1 - Math.pow(1 - progress, 3);
+        const current = target * eased;
+        el.textContent = prefix + current.toLocaleString(undefined, {
+          minimumFractionDigits: decimals,
+          maximumFractionDigits: decimals
+        }) + suffix;
+        if (progress < 1) requestAnimationFrame(update);
+      }
+      requestAnimationFrame(update);
+    }
+
+    async function loadPage1() {
+      const res = await fetch(`${API_BASE}/page1?${getQueryParams()}`);
+      const d = await res.json();
+
+      // KPI Cards
+      const kpis = [
+        { label: "Net Revenue", val: d.kpis.total_net_revenue / 1e6, prefix: "$", suffix: "M", dec: 2, icon: "dollar-sign", accent: "text-indigo-400" },
+        { label: "Units Sold", val: d.kpis.total_units_sold, prefix: "", suffix: "", dec: 0, icon: "shopping-bag", accent: "text-cyan-400" },
+        { label: "Units Ordered", val: d.kpis.total_units_ordered, prefix: "", suffix: "", dec: 0, icon: "package", accent: "text-violet-400" },
+        { label: "Avg Inventory", val: d.kpis.avg_inventory, prefix: "", suffix: "", dec: 1, icon: "layers", accent: "text-emerald-400" },
+        { label: "Forecast Accuracy", val: d.kpis.avg_forecast_accuracy, prefix: "", suffix: "%", dec: 2, icon: "target", accent: "text-pink-400" },
+        { label: "Unique Products", val: d.kpis.total_products, prefix: "", suffix: "", dec: 0, icon: "box", accent: "text-amber-400" }
+      ];
+
+      document.getElementById("kpiGrid").innerHTML = kpis.map((k, i) => `
+        <div class="glass-card p-4 reveal delay-${i + 1}">
+          <div class="flex items-center justify-between mb-2">
+            <span class="text-[11px] font-medium text-gray-400">${k.label}</span>
+            <i data-lucide="${k.icon}" class="w-4 h-4 ${k.accent}"></i>
+          </div>
+          <p id="kpi-val-${i}" class="text-xl md:text-2xl font-bold text-white tracking-tight">0</p>
+        </div>
+      `).join("");
+
+      lucide.createIcons();
+      kpis.forEach((k, i) => {
+        animateCounter(document.getElementById(`kpi-val-${i}`), k.val, k.prefix, k.suffix, k.dec);
+      });
+
+      // 1. Monthly Trend (Spline Area Glow)
+      const years = [...new Set(d.monthly_trend.map(r => r.year))];
+      const colors = [
+        { line: "#8B5CF6", fill: "rgba(139, 92, 246, 0.16)" },
+        { line: "#06B6D4", fill: "rgba(6, 182, 212, 0.14)" }
+      ];
+      const trendTraces = years.map((yr, idx) => {
+        const rows = d.monthly_trend.filter(r => r.year === yr);
+        const c = colors[idx % colors.length];
+        return {
+          x: rows.map(r => r.month_name.slice(0, 3)),
+          y: rows.map(r => r.units_sold),
+          name: String(yr),
+          type: "scatter",
+          mode: "lines+markers",
+          fill: "tozeroy",
+          fillcolor: c.fill,
+          line: { color: c.line, width: 3, shape: "spline" },
+          marker: { size: 6, color: c.line }
+        };
+      });
+      Plotly.newPlot("chartMonthlyTrend", trendTraces, glassPlotLayout("Monthly Units Sold Trend (YoY)"), plotConfig);
+
+      // 2. Category Performance
+      Plotly.newPlot("chartCategoryPerf", [
+        {
+          x: d.category_performance.map(r => r.category),
+          y: d.category_performance.map(r => r.net_revenue),
+          name: "Net Revenue ($)",
+          type: "bar",
+          marker: { color: "#6366F1", opacity: 0.88 }
+        },
+        {
+          x: d.category_performance.map(r => r.category),
+          y: d.category_performance.map(r => r.units_sold),
+          name: "Units Sold",
+          type: "scatter",
+          mode: "lines+markers",
+          yaxis: "y2",
+          line: { color: "#38BDF8", width: 2.8, shape: "spline" },
+          marker: { size: 7, color: "#38BDF8" }
+        }
+      ], {
+        ...glassPlotLayout("Category Performance: Net Revenue vs Units"),
+        yaxis2: { overlaying: "y", side: "right", showgrid: false, tickfont: { color: "#38BDF8" } }
+      }, plotConfig);
+
+      // 3. Avg Price vs Competitor Price
+      Plotly.newPlot("chartPriceComp", [
+        { x: d.price_comparison.map(r => r.category), y: d.price_comparison.map(r => r.avg_price), name: "Our Price", type: "bar", marker: { color: "#8B5CF6" } },
+        { x: d.price_comparison.map(r => r.category), y: d.price_comparison.map(r => r.avg_comp_price), name: "Competitor", type: "bar", marker: { color: "#EC4899" } }
+      ], { ...glassPlotLayout("Avg Price vs Competitor Price"), barmode: "group" }, plotConfig);
+
+      // 4. Discount Extremes
+      const sortedDisc = [...d.discount_extremes].sort((a, b) => a.avg_discount - b.avg_discount);
+      Plotly.newPlot("chartDiscountExtremes", [{
+        y: sortedDisc.map(r => r.product_id),
+        x: sortedDisc.map(r => r.avg_discount),
+        type: "bar",
+        orientation: "h",
+        marker: { color: sortedDisc.map(r => r.group_type === "High Discount" ? "#F43F5E" : "#10B981") }
+      }], glassPlotLayout("Top 5 High vs Low Discount Products (%)"), plotConfig);
+
+      // 5. Seasonality Sales
+      Plotly.newPlot("chartSeasonality", [{
+        x: d.seasonality_sales.map(r => r.seasonality),
+        y: d.seasonality_sales.map(r => r.units_sold),
+        type: "bar",
+        marker: { color: ["#06B6D4", "#8B5CF6", "#6366F1", "#EC4899"] }
+      }], glassPlotLayout("Seasonality-wise Total Units Sold"), plotConfig);
+    }
+
+    async function loadPage2() {
+      const res = await fetch(`${API_BASE}/page2?${getQueryParams()}`);
+      const d = await res.json();
+
+      // 1. Region-wise Net Revenue
+      Plotly.newPlot("chartRegionRev", [{
+        x: d.region_revenue.map(r => r.region),
+        y: d.region_revenue.map(r => r.net_revenue),
+        type: "bar",
+        marker: { color: ["#6366F1", "#8B5CF6", "#06B6D4", "#EC4899"] }
+      }], glassPlotLayout("Region-wise Net Revenue ($)"), plotConfig);
+
+      // 2. Category x Weather Heatmap
+      const cats = [...new Set(d.weather_category_heatmap.map(r => r.category))];
+      const weathers = [...new Set(d.weather_category_heatmap.map(r => r.weather))];
+      const zMatrix = cats.map(c => weathers.map(w => {
+        const match = d.weather_category_heatmap.find(r => r.category === c && r.weather === w);
+        return match ? match.units_sold : 0;
+      }));
+      Plotly.newPlot("chartWeatherHeatmap", [{
+        x: weathers, y: cats, z: zMatrix, type: "heatmap",
+        colorscale: [[0, "#0F172A"], [0.5, "#6366F1"], [1, "#06B6D4"]]
+      }], glassPlotLayout("Category × Weather Units Sold Heatmap"), plotConfig);
+
+      // 3. Actual vs Demand Forecast
+      Plotly.newPlot("chartActualForecast", [
+        { x: d.actual_vs_forecast.map(r => r.category), y: d.actual_vs_forecast.map(r => r.actual_units), name: "Actual", type: "bar", marker: { color: "#10B981" } },
+        { x: d.actual_vs_forecast.map(r => r.category), y: d.actual_vs_forecast.map(r => r.forecast_units), name: "Forecast", type: "bar", marker: { color: "#8B5CF6" } }
+      ], { ...glassPlotLayout("Actual Units Sold vs Demand Forecast"), barmode: "group" }, plotConfig);
+
+      // 4. Discount Slab vs Net Revenue
+      Plotly.newPlot("chartDiscountImpact", [{
+        x: d.discount_impact.map(r => `${r.discount}%`),
+        y: d.discount_impact.map(r => r.net_revenue),
+        type: "scatter",
+        mode: "lines+markers",
+        fill: "tozeroy",
+        fillcolor: "rgba(245, 158, 11, 0.14)",
+        line: { color: "#F59E0B", width: 3, shape: "spline" },
+        marker: { size: 7, color: "#F59E0B" }
+      }], glassPlotLayout("Discount Slab vs Net Revenue ($)"), plotConfig);
+
+      // 5. Competitor Price Gap vs Avg Sales
+      Plotly.newPlot("chartPriceGap", [{
+        x: d.price_gap_sales.map(r => r.gap_bucket),
+        y: d.price_gap_sales.map(r => r.avg_units_sold),
+        type: "bar",
+        marker: { color: "#A855F7" }
+      }], glassPlotLayout("Competitor Price Gap vs Avg Units Sold"), plotConfig);
+    }
+
+    async function loadPage3() {
+      const res = await fetch(`${API_BASE}/page3?${getQueryParams()}`);
+      const d = await res.json();
+      document.getElementById("recGrid").innerHTML = d.recommendations.map((rec, i) => `
+        <div class="glass-card p-6 flex flex-col justify-between gap-4 reveal delay-${(i % 5) + 1}">
+          <div>
+            <div class="flex items-start justify-between gap-3 mb-3">
+              <h3 class="text-base font-bold text-white leading-snug">${rec.title}</h3>
+              <span class="shrink-0 text-[11px] px-2.5 py-1 rounded-full font-semibold ${
+                rec.priority === 'High Impact'
+                  ? 'bg-rose-500/15 text-rose-400 border border-rose-500/30'
+                  : 'bg-amber-500/15 text-amber-300 border border-amber-500/30'
+              }">${rec.priority}</span>
+            </div>
+            <div class="text-xs text-cyan-300 bg-cyan-500/10 border border-cyan-500/20 rounded-xl px-3 py-2 mb-3">
+              <span class="font-semibold text-cyan-200">Data Proof:</span> ${rec.metric_proof}
+            </div>
+            <p class="text-sm text-gray-300 leading-relaxed">${rec.action}</p>
+          </div>
+        </div>
+      `).join("");
+      lucide.createIcons();
+    }
+
+    // Init
+    (async () => {
+      lucide.createIcons();
+      await loadFilters();
+      loadPage1();
+    })();
+  </script>
+</body>
+</html>
