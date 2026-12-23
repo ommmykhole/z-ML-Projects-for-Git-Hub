@@ -1,0 +1,1001 @@
+Vehicle_ID,Vehicle_Model,Category,Fuel_Type,Manufacturing_Year,Purchase_Price,Selling_Price,Branch,Stock_Status
+VEH0001,Thar,Compact SUV,Petrol,2021,1388513,1271064,Mumbai,Available
+VEH0002,Harrier,Hatchback,Petrol,2022,669746,2858126,Nashik,Sold
+VEH0003,Fortuner,Luxury,Hybrid,2025,2067043,2929518,Aurangabad,Available
+VEH0004,Scorpio N,Hatchback,Hybrid,2026,600025,2042987,Mumbai,Available
+VEH0005,Innova,Luxury,Diesel,2023,1959525,850319,Nagpur,Sold
+VEH0006,Venue,Compact SUV,Electric,2023,1699728,1439949,Nashik,Sold
+VEH0007,Innova,Compact SUV,Electric,2023,2043992,634012,Mumbai,Available
+VEH0008,Creta,SUV,Hybrid,2024,684484,1266775,Nashik,Available
+VEH0009,Nexon,Luxury,Hybrid,2020,2459484,2194550,Mumbai,Available
+VEH0010,Nexon,Luxury,Petrol,2026,690043,1107730,Nagpur,Available
+VEH0011,Scorpio N,Sedan,Hybrid,2022,1346278,2332679,Nashik,Available
+VEH0012,Scorpio N,Sedan,Petrol,2021,1614056,2729313,Mumbai,Sold
+VEH0013,Creta,Sedan,Hybrid,2023,1267128,1054529,Nagpur,Available
+VEH0014,Thar,Hatchback,Diesel,2022,815104,2944218,Aurangabad,Available
+VEH0015,Fortuner,Sedan,Diesel,2023,734622,1913122,Nagpur,Available
+VEH0016,Harrier,Luxury,Petrol,2026,934368,1711766,Nagpur,Reserved
+VEH0017,Harrier,Hatchback,Electric,2023,1969042,1139203,Aurangabad,Available
+VEH0018,XUV700,Compact SUV,Diesel,2021,2420773,1911629,Nagpur,Available
+VEH0019,XUV700,SUV,Petrol,2025,2190129,1500542,Aurangabad,Available
+VEH0020,Thar,Sedan,Hybrid,2025,2383145,634112,Aurangabad,Available
+VEH0021,XUV700,Compact SUV,Hybrid,2026,1237371,1735166,Aurangabad,Available
+VEH0022,XUV700,Luxury,Petrol,2025,1667498,2290336,Mumbai,Available
+VEH0023,Creta,SUV,Electric,2024,1016576,894768,Nashik,Available
+VEH0024,Creta,Compact SUV,Petrol,2020,2194144,661264,Mumbai,Available
+VEH0025,XUV700,SUV,Petrol,2024,1988204,1500198,Aurangabad,Available
+VEH0026,Innova,Sedan,Diesel,2022,1854596,2567775,Nashik,Available
+VEH0027,Safari,Luxury,Petrol,2024,1380979,1243790,Nashik,Available
+VEH0028,Safari,SUV,Petrol,2022,1229024,1043148,Aurangabad,Available
+VEH0029,Thar,Compact SUV,Hybrid,2022,1336659,1818284,Nashik,Available
+VEH0030,Harrier,Sedan,Diesel,2020,2236386,2408570,Nashik,Available
+VEH0031,Scorpio N,Sedan,Hybrid,2021,1633009,1788878,Mumbai,Sold
+VEH0032,Thar,Compact SUV,Hybrid,2026,573704,2548058,Nashik,Available
+VEH0033,XUV700,Compact SUV,Electric,2020,1031149,1094523,Aurangabad,Available
+VEH0034,Creta,SUV,Electric,2026,738366,2923016,Pune,Available
+VEH0035,Nexon,Hatchback,Diesel,2025,824058,2198515,Pune,Reserved
+VEH0036,Innova,Sedan,Diesel,2025,1612464,1222207,Pune,Sold
+VEH0037,Venue,SUV,Electric,2024,1365718,1311232,Aurangabad,Available
+VEH0038,Creta,Compact SUV,Electric,2022,1085581,1242064,Pune,Available
+VEH0039,Safari,SUV,Electric,2023,713596,1465630,Mumbai,Available
+VEH0040,Creta,Compact SUV,Electric,2023,568515,1793387,Aurangabad,Available
+VEH0041,Innova,Luxury,Electric,2026,916740,730697,Aurangabad,Available
+VEH0042,Scorpio N,Compact SUV,Hybrid,2022,769209,2585500,Aurangabad,Sold
+VEH0043,XUV700,Compact SUV,Diesel,2026,2241620,1909989,Nashik,Available
+VEH0044,Nexon,Compact SUV,Hybrid,2020,2161584,768678,Nashik,Sold
+VEH0045,Safari,Hatchback,Hybrid,2021,1713013,1031856,Nashik,Available
+VEH0046,Safari,Compact SUV,Petrol,2020,2393884,2216999,Nagpur,Sold
+VEH0047,Fortuner,Sedan,Hybrid,2022,1441208,1685643,Mumbai,Sold
+VEH0048,Harrier,Sedan,Electric,2022,688929,1575924,Aurangabad,Available
+VEH0049,Scorpio N,SUV,Electric,2021,1685270,1403789,Aurangabad,Available
+VEH0050,Safari,Hatchback,Petrol,2026,1370229,770923,Nashik,Available
+VEH0051,Harrier,SUV,Petrol,2024,741540,900406,Aurangabad,Available
+VEH0052,Safari,Sedan,Petrol,2024,1517507,1117961,Aurangabad,Available
+VEH0053,XUV700,Sedan,Petrol,2021,2164005,1635598,Pune,Available
+VEH0054,Harrier,Luxury,Petrol,2024,1512211,763944,Aurangabad,Available
+VEH0055,Innova,Compact SUV,Hybrid,2023,746476,2130523,Nagpur,Reserved
+VEH0056,Fortuner,Sedan,Petrol,2024,1529237,1161700,Nashik,Available
+VEH0057,XUV700,SUV,Hybrid,2024,1496836,1958454,Mumbai,Reserved
+VEH0058,Innova,SUV,Diesel,2024,1913110,1670804,Mumbai,Available
+VEH0059,Nexon,Compact SUV,Petrol,2023,1907576,2817779,Pune,Sold
+VEH0060,Scorpio N,Compact SUV,Petrol,2026,2401209,2703627,Mumbai,Available
+VEH0061,Scorpio N,Luxury,Hybrid,2024,925910,2318664,Mumbai,Available
+VEH0062,Venue,Hatchback,Diesel,2025,2424774,841382,Nashik,Sold
+VEH0063,Venue,SUV,Hybrid,2023,522995,1415977,Nashik,Available
+VEH0064,Harrier,Compact SUV,Hybrid,2021,1378752,1616254,Nagpur,Sold
+VEH0065,Scorpio N,SUV,Petrol,2020,2153005,2402348,Pune,Available
+VEH0066,Harrier,Compact SUV,Electric,2021,2212355,2365692,Mumbai,Available
+VEH0067,Venue,Sedan,Electric,2020,941168,1030037,Nagpur,Available
+VEH0068,Nexon,SUV,Hybrid,2021,1540532,2989911,Pune,Sold
+VEH0069,Safari,Sedan,Petrol,2025,1189197,2326681,Mumbai,Available
+VEH0070,Innova,SUV,Diesel,2020,1619375,2960541,Mumbai,Sold
+VEH0071,Creta,Hatchback,Electric,2020,2252813,717408,Nashik,Sold
+VEH0072,Harrier,Luxury,Diesel,2022,999471,1236431,Aurangabad,Available
+VEH0073,Nexon,Sedan,Electric,2020,2380695,2590933,Pune,Available
+VEH0074,Innova,Compact SUV,Petrol,2020,1255027,1399288,Mumbai,Sold
+VEH0075,Scorpio N,Hatchback,Hybrid,2022,1585852,1836541,Pune,Available
+VEH0076,Safari,SUV,Diesel,2024,2107387,2636721,Nagpur,Available
+VEH0077,Innova,Sedan,Diesel,2024,1745703,2240913,Nagpur,Available
+VEH0078,Fortuner,SUV,Hybrid,2022,816759,2493190,Aurangabad,Available
+VEH0079,Venue,SUV,Diesel,2023,989858,2568881,Mumbai,Available
+VEH0080,Innova,SUV,Electric,2020,2051832,2383367,Nashik,Available
+VEH0081,Creta,Luxury,Hybrid,2020,510514,2343685,Mumbai,Sold
+VEH0082,Nexon,Luxury,Electric,2022,547456,917798,Pune,Available
+VEH0083,Safari,Compact SUV,Electric,2022,507233,1851222,Nagpur,Available
+VEH0084,XUV700,Sedan,Petrol,2023,1811822,1090783,Pune,Reserved
+VEH0085,Innova,Hatchback,Electric,2025,1614709,1441813,Aurangabad,Sold
+VEH0086,Thar,Hatchback,Petrol,2024,1333147,1707177,Nagpur,Sold
+VEH0087,Creta,Hatchback,Diesel,2021,2026985,1386796,Nashik,Available
+VEH0088,Creta,SUV,Diesel,2025,1396977,1814216,Nagpur,Sold
+VEH0089,Thar,Luxury,Petrol,2026,1128373,1064710,Mumbai,Available
+VEH0090,Fortuner,Sedan,Electric,2024,1133389,1918156,Mumbai,Available
+VEH0091,XUV700,SUV,Hybrid,2020,1948048,2592834,Nagpur,Available
+VEH0092,Venue,Luxury,Hybrid,2026,1657260,1711871,Aurangabad,Available
+VEH0093,Nexon,Luxury,Petrol,2025,1875520,2054430,Mumbai,Sold
+VEH0094,Safari,Sedan,Diesel,2022,2070692,1321075,Mumbai,Available
+VEH0095,Nexon,Sedan,Diesel,2023,1119225,2766561,Nashik,Sold
+VEH0096,XUV700,Sedan,Hybrid,2024,2114412,1600610,Nagpur,Sold
+VEH0097,Nexon,SUV,Petrol,2023,1757848,1121998,Mumbai,Available
+VEH0098,Thar,Compact SUV,Hybrid,2026,1984159,1927877,Aurangabad,Available
+VEH0099,Creta,Sedan,Electric,2024,2463853,2884319,Pune,Available
+VEH0100,Nexon,Compact SUV,Electric,2025,2186679,2499955,Nagpur,Available
+VEH0101,Harrier,SUV,Petrol,2020,1769570,2128914,Nashik,Available
+VEH0102,Innova,Compact SUV,Petrol,2021,1487886,2505888,Mumbai,Reserved
+VEH0103,XUV700,Hatchback,Electric,2023,627602,604507,Aurangabad,Available
+VEH0104,Fortuner,Compact SUV,Diesel,2023,2199134,2538142,Nagpur,Available
+VEH0105,Harrier,Sedan,Petrol,2021,2461328,1692564,Aurangabad,Sold
+VEH0106,Thar,SUV,Electric,2023,2492285,1272225,Aurangabad,Available
+VEH0107,Scorpio N,Sedan,Electric,2023,1312002,2040334,Nashik,Sold
+VEH0108,Thar,Hatchback,Diesel,2024,1972047,2724365,Nagpur,Available
+VEH0109,Fortuner,Sedan,Diesel,2024,2094046,997693,Mumbai,Available
+VEH0110,Fortuner,Sedan,Diesel,2021,1850093,2572613,Nashik,Available
+VEH0111,Harrier,Sedan,Diesel,2026,1853739,2304801,Mumbai,Available
+VEH0112,Innova,Luxury,Hybrid,2020,693691,1817745,Pune,Available
+VEH0113,XUV700,Hatchback,Diesel,2025,778187,1944091,Aurangabad,Sold
+VEH0114,Venue,Sedan,Hybrid,2025,1987324,2932284,Pune,Available
+VEH0115,Creta,Sedan,Petrol,2026,732362,1004470,Aurangabad,Reserved
+VEH0116,Harrier,Sedan,Electric,2023,697008,735090,Nashik,Available
+VEH0117,Fortuner,SUV,Hybrid,2020,781383,1391624,Mumbai,Available
+VEH0118,Scorpio N,Luxury,Petrol,2021,1690064,1494586,Mumbai,Available
+VEH0119,Safari,SUV,Petrol,2026,2207348,1324276,Nashik,Reserved
+VEH0120,Fortuner,Luxury,Hybrid,2021,1368408,2201207,Nagpur,Available
+VEH0121,Innova,Sedan,Petrol,2024,1048694,1455738,Pune,Available
+VEH0122,Innova,Hatchback,Petrol,2023,1812595,1654405,Pune,Sold
+VEH0123,Fortuner,Compact SUV,Hybrid,2022,2061023,2207245,Mumbai,Available
+VEH0124,Innova,Compact SUV,Petrol,2021,995288,2909305,Mumbai,Sold
+VEH0125,Harrier,Sedan,Diesel,2026,1947544,2977559,Mumbai,Available
+VEH0126,Fortuner,SUV,Diesel,2023,979969,2609386,Nashik,Sold
+VEH0127,Fortuner,Hatchback,Electric,2020,709097,1084427,Nagpur,Reserved
+VEH0128,XUV700,Luxury,Petrol,2026,894569,2394834,Pune,Sold
+VEH0129,Creta,Sedan,Electric,2024,1182346,1124436,Aurangabad,Available
+VEH0130,Scorpio N,Hatchback,Diesel,2025,1504411,1197202,Nashik,Available
+VEH0131,Innova,Hatchback,Diesel,2020,1522405,2153687,Pune,Reserved
+VEH0132,XUV700,Luxury,Diesel,2021,1301123,2621913,Nagpur,Available
+VEH0133,Venue,Hatchback,Petrol,2021,700919,2640987,Nashik,Available
+VEH0134,Venue,SUV,Petrol,2020,1334507,1709229,Pune,Sold
+VEH0135,Nexon,SUV,Diesel,2021,1559370,792593,Nashik,Available
+VEH0136,Harrier,SUV,Electric,2026,699542,1941795,Pune,Available
+VEH0137,Harrier,Hatchback,Electric,2023,2220342,2596777,Pune,Available
+VEH0138,Thar,SUV,Hybrid,2021,1886650,2689884,Nagpur,Available
+VEH0139,Scorpio N,Luxury,Diesel,2024,2319833,1572048,Aurangabad,Available
+VEH0140,Fortuner,Hatchback,Electric,2023,2492952,609795,Nagpur,Sold
+VEH0141,Innova,Compact SUV,Diesel,2026,1590284,2237419,Pune,Available
+VEH0142,Scorpio N,Hatchback,Electric,2022,2450500,2111546,Nashik,Sold
+VEH0143,Nexon,Luxury,Hybrid,2021,1393061,1227395,Nagpur,Sold
+VEH0144,Thar,Compact SUV,Hybrid,2021,2486880,2577752,Aurangabad,Sold
+VEH0145,XUV700,Hatchback,Diesel,2024,1723045,2096030,Pune,Available
+VEH0146,Scorpio N,SUV,Electric,2026,1147601,611009,Nagpur,Sold
+VEH0147,XUV700,Sedan,Petrol,2024,1307784,778168,Nagpur,Available
+VEH0148,Venue,Sedan,Hybrid,2025,2436983,2323480,Nagpur,Available
+VEH0149,Innova,SUV,Diesel,2026,1904568,2591367,Nagpur,Sold
+VEH0150,Nexon,Sedan,Diesel,2020,1260956,1975330,Nashik,Available
+VEH0151,Fortuner,Sedan,Electric,2020,1957230,930328,Aurangabad,Reserved
+VEH0152,Innova,SUV,Diesel,2020,1506425,814709,Aurangabad,Available
+VEH0153,Creta,SUV,Hybrid,2024,1331431,1459375,Pune,Sold
+VEH0154,Harrier,Hatchback,Diesel,2020,2091346,1600294,Mumbai,Available
+VEH0155,Nexon,Hatchback,Diesel,2026,663543,2064003,Nashik,Reserved
+VEH0156,Scorpio N,SUV,Petrol,2020,2382287,1546984,Pune,Available
+VEH0157,Innova,Luxury,Petrol,2022,871557,2885362,Pune,Available
+VEH0158,Safari,Sedan,Hybrid,2020,999964,2492901,Nagpur,Available
+VEH0159,Harrier,Hatchback,Electric,2021,554213,777265,Mumbai,Available
+VEH0160,Harrier,Sedan,Petrol,2025,1400341,1447790,Mumbai,Available
+VEH0161,Safari,Compact SUV,Electric,2024,1299458,1907981,Nashik,Available
+VEH0162,Thar,SUV,Hybrid,2023,1787273,790128,Mumbai,Available
+VEH0163,Thar,Luxury,Petrol,2025,847328,2290792,Pune,Available
+VEH0164,Safari,Compact SUV,Electric,2022,505435,2231570,Mumbai,Available
+VEH0165,Creta,Compact SUV,Petrol,2024,639565,2575556,Mumbai,Sold
+VEH0166,Venue,Compact SUV,Hybrid,2026,1751875,1179294,Aurangabad,Sold
+VEH0167,Safari,SUV,Hybrid,2024,1345753,2260102,Pune,Sold
+VEH0168,Venue,Hatchback,Petrol,2021,1420267,2945170,Mumbai,Sold
+VEH0169,Innova,SUV,Electric,2026,1831109,2111710,Mumbai,Available
+VEH0170,Creta,Hatchback,Diesel,2025,531498,2367091,Nagpur,Available
+VEH0171,Nexon,Compact SUV,Diesel,2025,2398763,1432230,Mumbai,Available
+VEH0172,Venue,Compact SUV,Petrol,2020,1387977,1725847,Mumbai,Sold
+VEH0173,Harrier,Luxury,Electric,2026,1060113,1416609,Aurangabad,Reserved
+VEH0174,Innova,Hatchback,Diesel,2021,1827654,990166,Pune,Available
+VEH0175,Harrier,Compact SUV,Hybrid,2020,1029862,1992935,Nashik,Available
+VEH0176,Creta,Sedan,Electric,2020,2203562,2255464,Pune,Available
+VEH0177,Venue,Luxury,Diesel,2024,2242115,2006819,Nagpur,Available
+VEH0178,XUV700,SUV,Electric,2025,1419091,1964170,Pune,Available
+VEH0179,Creta,Luxury,Petrol,2020,542782,1478835,Mumbai,Available
+VEH0180,Creta,Sedan,Electric,2022,1521728,1223578,Nagpur,Reserved
+VEH0181,XUV700,Hatchback,Diesel,2022,947628,1493964,Pune,Available
+VEH0182,Innova,SUV,Petrol,2025,1609137,2828588,Nagpur,Reserved
+VEH0183,Venue,SUV,Electric,2022,970440,1443353,Nashik,Sold
+VEH0184,Venue,Hatchback,Hybrid,2024,1421913,2979093,Pune,Sold
+VEH0185,Harrier,Luxury,Diesel,2021,2462167,1885979,Mumbai,Sold
+VEH0186,Creta,Compact SUV,Petrol,2023,964535,2205399,Nagpur,Sold
+VEH0187,Creta,Luxury,Electric,2020,2040808,908444,Aurangabad,Sold
+VEH0188,Fortuner,Sedan,Hybrid,2023,1051039,2713257,Nagpur,Sold
+VEH0189,Nexon,Compact SUV,Diesel,2021,1848894,1203760,Aurangabad,Available
+VEH0190,Creta,Luxury,Hybrid,2021,2457686,1297389,Mumbai,Reserved
+VEH0191,Scorpio N,Hatchback,Electric,2024,556572,2319799,Nashik,Sold
+VEH0192,Nexon,Sedan,Electric,2022,2396424,2775249,Aurangabad,Sold
+VEH0193,Scorpio N,Sedan,Petrol,2022,1953833,861674,Nashik,Sold
+VEH0194,Venue,Sedan,Hybrid,2021,916443,2838671,Nagpur,Available
+VEH0195,Nexon,Compact SUV,Petrol,2024,2370209,646940,Mumbai,Available
+VEH0196,Creta,SUV,Diesel,2024,536069,1333307,Aurangabad,Available
+VEH0197,XUV700,Compact SUV,Petrol,2025,1237550,2782153,Nagpur,Available
+VEH0198,Harrier,Luxury,Diesel,2026,1312802,1656504,Pune,Sold
+VEH0199,Scorpio N,SUV,Electric,2020,2298954,2814669,Nagpur,Available
+VEH0200,Nexon,Luxury,Electric,2026,2460350,2554702,Nashik,Available
+VEH0201,Creta,SUV,Hybrid,2022,1282533,2055105,Mumbai,Available
+VEH0202,Nexon,Compact SUV,Diesel,2021,1429090,994775,Mumbai,Available
+VEH0203,Creta,Sedan,Electric,2025,1205591,1699469,Nagpur,Sold
+VEH0204,Creta,Hatchback,Hybrid,2023,887902,1925887,Pune,Sold
+VEH0205,Creta,Sedan,Hybrid,2022,2471402,1787171,Nashik,Available
+VEH0206,Fortuner,Compact SUV,Petrol,2020,2400302,1021655,Nagpur,Available
+VEH0207,Harrier,SUV,Hybrid,2024,2152332,2027098,Nagpur,Available
+VEH0208,XUV700,Sedan,Electric,2021,1184659,1729636,Mumbai,Available
+VEH0209,XUV700,Compact SUV,Petrol,2022,1639291,1399717,Nashik,Available
+VEH0210,Nexon,Luxury,Diesel,2023,1619369,2052765,Pune,Reserved
+VEH0211,Nexon,Hatchback,Diesel,2020,939717,2601854,Mumbai,Available
+VEH0212,Creta,Sedan,Electric,2020,1212494,1521806,Nagpur,Available
+VEH0213,Fortuner,SUV,Electric,2025,1135960,1371136,Mumbai,Available
+VEH0214,Creta,Luxury,Petrol,2022,902993,1391043,Mumbai,Sold
+VEH0215,Fortuner,Compact SUV,Petrol,2023,1690897,1793728,Aurangabad,Sold
+VEH0216,Creta,Hatchback,Electric,2020,2193766,1467050,Mumbai,Sold
+VEH0217,Scorpio N,SUV,Electric,2021,1569966,2718026,Mumbai,Available
+VEH0218,Scorpio N,Compact SUV,Diesel,2020,1568945,2104329,Nashik,Sold
+VEH0219,Venue,Compact SUV,Diesel,2023,643953,2377850,Mumbai,Available
+VEH0220,Creta,Sedan,Diesel,2024,1820307,1135888,Pune,Available
+VEH0221,Harrier,Sedan,Electric,2024,724872,1339860,Nagpur,Available
+VEH0222,Venue,SUV,Hybrid,2025,967543,1218636,Nashik,Available
+VEH0223,Nexon,Compact SUV,Electric,2022,1393441,2802888,Mumbai,Sold
+VEH0224,Innova,Sedan,Electric,2023,981127,2459722,Pune,Reserved
+VEH0225,Creta,Hatchback,Diesel,2025,981363,735797,Nagpur,Available
+VEH0226,Scorpio N,Hatchback,Electric,2026,1262922,2324620,Nashik,Sold
+VEH0227,Innova,Compact SUV,Petrol,2020,1425337,1575415,Pune,Sold
+VEH0228,Fortuner,Sedan,Electric,2026,2059366,1235861,Mumbai,Reserved
+VEH0229,Innova,SUV,Electric,2020,1595589,2972388,Aurangabad,Available
+VEH0230,Harrier,SUV,Electric,2024,1141629,958062,Aurangabad,Available
+VEH0231,Creta,SUV,Electric,2025,1414217,2722609,Nashik,Available
+VEH0232,XUV700,Hatchback,Hybrid,2024,2267556,2677645,Pune,Sold
+VEH0233,Innova,Sedan,Electric,2021,1695402,2001471,Nagpur,Available
+VEH0234,XUV700,Sedan,Petrol,2026,1131872,2760046,Pune,Available
+VEH0235,Fortuner,Hatchback,Petrol,2026,578113,1185593,Aurangabad,Available
+VEH0236,Venue,SUV,Electric,2024,989847,2316548,Nashik,Available
+VEH0237,XUV700,SUV,Diesel,2021,2421792,1358201,Mumbai,Sold
+VEH0238,Venue,Compact SUV,Hybrid,2020,1583858,809699,Pune,Sold
+VEH0239,Scorpio N,Luxury,Electric,2025,667809,1618143,Aurangabad,Sold
+VEH0240,Creta,Sedan,Electric,2021,2059764,2487145,Nagpur,Sold
+VEH0241,Innova,Sedan,Electric,2025,2039219,2697711,Nashik,Available
+VEH0242,Scorpio N,Sedan,Diesel,2026,786268,2501257,Mumbai,Available
+VEH0243,Scorpio N,Luxury,Diesel,2025,2405110,637361,Pune,Available
+VEH0244,Safari,Compact SUV,Diesel,2026,895412,2361856,Nagpur,Available
+VEH0245,Thar,Luxury,Hybrid,2021,2396535,2941102,Mumbai,Available
+VEH0246,Harrier,SUV,Petrol,2026,892515,600037,Aurangabad,Sold
+VEH0247,Venue,SUV,Hybrid,2022,2465950,903564,Aurangabad,Available
+VEH0248,Safari,Sedan,Diesel,2026,596651,1221531,Nagpur,Sold
+VEH0249,Thar,Hatchback,Petrol,2024,1795125,2657632,Aurangabad,Available
+VEH0250,Harrier,Sedan,Petrol,2021,585395,1253668,Nashik,Available
+VEH0251,Venue,Hatchback,Diesel,2020,1035633,1303645,Nagpur,Available
+VEH0252,Creta,Luxury,Diesel,2025,1410976,1317368,Aurangabad,Available
+VEH0253,Harrier,SUV,Hybrid,2023,2369085,1905927,Pune,Available
+VEH0254,Innova,Hatchback,Diesel,2021,1941149,1385838,Aurangabad,Available
+VEH0255,Scorpio N,Luxury,Petrol,2024,2270336,1193975,Nashik,Available
+VEH0256,Thar,SUV,Electric,2026,2084919,1458379,Mumbai,Available
+VEH0257,Thar,Hatchback,Diesel,2025,865837,2882373,Mumbai,Available
+VEH0258,Thar,Sedan,Diesel,2022,1633859,1452224,Aurangabad,Sold
+VEH0259,Venue,Sedan,Hybrid,2020,1593060,2992735,Mumbai,Sold
+VEH0260,Innova,Sedan,Hybrid,2022,1101802,1824322,Aurangabad,Available
+VEH0261,Harrier,Luxury,Diesel,2023,1638711,1961968,Nashik,Sold
+VEH0262,Scorpio N,Sedan,Petrol,2021,797915,1300731,Mumbai,Sold
+VEH0263,Innova,Compact SUV,Petrol,2025,2054270,2402218,Pune,Sold
+VEH0264,Safari,SUV,Electric,2021,688726,2341233,Aurangabad,Available
+VEH0265,Creta,Luxury,Diesel,2024,1988332,1159031,Mumbai,Available
+VEH0266,XUV700,Sedan,Hybrid,2021,714223,2896976,Nashik,Sold
+VEH0267,Innova,SUV,Petrol,2020,1396716,1849699,Nashik,Available
+VEH0268,Safari,Hatchback,Electric,2023,1665975,2719228,Pune,Reserved
+VEH0269,Scorpio N,Sedan,Diesel,2022,2439893,841424,Nashik,Sold
+VEH0270,XUV700,SUV,Petrol,2023,1015609,806384,Nashik,Available
+VEH0271,XUV700,Compact SUV,Diesel,2025,2495457,2947851,Mumbai,Available
+VEH0272,Innova,Hatchback,Diesel,2021,1513071,744938,Aurangabad,Available
+VEH0273,Thar,Compact SUV,Petrol,2025,1729221,2860529,Nagpur,Available
+VEH0274,Nexon,SUV,Petrol,2022,1198093,1579907,Nashik,Available
+VEH0275,Scorpio N,Compact SUV,Petrol,2025,1677920,813968,Nashik,Available
+VEH0276,Thar,SUV,Diesel,2024,1691408,988388,Nagpur,Available
+VEH0277,Scorpio N,SUV,Diesel,2023,2186090,894957,Nashik,Available
+VEH0278,Nexon,Compact SUV,Electric,2022,1123538,2501737,Mumbai,Reserved
+VEH0279,Creta,SUV,Hybrid,2022,787906,1578190,Mumbai,Available
+VEH0280,Nexon,Sedan,Diesel,2026,1730634,1390944,Nagpur,Reserved
+VEH0281,Fortuner,SUV,Hybrid,2022,2238268,2947855,Nashik,Reserved
+VEH0282,Innova,Luxury,Petrol,2026,1719748,2064458,Nashik,Available
+VEH0283,Innova,SUV,Diesel,2020,1684592,1796278,Aurangabad,Sold
+VEH0284,Safari,Luxury,Electric,2026,548825,2815059,Nashik,Available
+VEH0285,Thar,SUV,Electric,2023,513877,2902743,Mumbai,Sold
+VEH0286,Safari,SUV,Hybrid,2025,923206,993852,Pune,Available
+VEH0287,Fortuner,Compact SUV,Petrol,2026,629065,1585461,Pune,Available
+VEH0288,Nexon,Sedan,Hybrid,2022,1132731,2237455,Pune,Available
+VEH0289,Innova,Sedan,Petrol,2023,861756,2116608,Pune,Available
+VEH0290,Venue,Hatchback,Electric,2026,617674,2406423,Nashik,Available
+VEH0291,Nexon,Compact SUV,Hybrid,2026,1663650,2550408,Nashik,Available
+VEH0292,Nexon,Compact SUV,Electric,2022,1017257,1227915,Aurangabad,Available
+VEH0293,Fortuner,Sedan,Electric,2024,896474,1776957,Nashik,Available
+VEH0294,Creta,Compact SUV,Petrol,2024,1800457,2006427,Pune,Available
+VEH0295,Scorpio N,Sedan,Hybrid,2026,531629,2445786,Nagpur,Available
+VEH0296,Fortuner,Compact SUV,Hybrid,2024,1455083,2568188,Nagpur,Available
+VEH0297,Scorpio N,SUV,Electric,2021,1702606,636382,Mumbai,Available
+VEH0298,Innova,Sedan,Electric,2022,1981257,1462219,Mumbai,Sold
+VEH0299,Fortuner,Sedan,Petrol,2021,1302207,1671917,Nashik,Available
+VEH0300,Scorpio N,Luxury,Diesel,2023,2018367,2318303,Nagpur,Sold
+VEH0301,Safari,Compact SUV,Diesel,2021,2036425,1874856,Pune,Available
+VEH0302,Fortuner,Compact SUV,Electric,2023,1189567,2235407,Pune,Sold
+VEH0303,Innova,Sedan,Diesel,2026,1964345,1083075,Pune,Available
+VEH0304,Fortuner,SUV,Diesel,2023,1527442,2377310,Nashik,Available
+VEH0305,Innova,SUV,Diesel,2023,762199,927370,Nashik,Available
+VEH0306,Fortuner,SUV,Diesel,2025,1273372,1857427,Aurangabad,Available
+VEH0307,Scorpio N,Compact SUV,Electric,2021,1637273,2764533,Pune,Available
+VEH0308,Creta,Luxury,Diesel,2025,1188233,1433142,Pune,Available
+VEH0309,Harrier,Sedan,Diesel,2026,1650081,878910,Nashik,Reserved
+VEH0310,Scorpio N,Hatchback,Petrol,2022,1891440,702416,Nashik,Available
+VEH0311,Thar,Luxury,Electric,2021,2270141,1697034,Aurangabad,Available
+VEH0312,XUV700,Hatchback,Hybrid,2022,2413207,1442653,Aurangabad,Sold
+VEH0313,Creta,Luxury,Hybrid,2022,1704966,2436517,Mumbai,Available
+VEH0314,Safari,SUV,Petrol,2023,533734,951637,Nagpur,Sold
+VEH0315,Nexon,Compact SUV,Petrol,2021,713299,1503282,Pune,Available
+VEH0316,Scorpio N,Hatchback,Electric,2022,1173882,777946,Pune,Sold
+VEH0317,Fortuner,Luxury,Hybrid,2024,642728,1543652,Aurangabad,Available
+VEH0318,Scorpio N,Compact SUV,Diesel,2022,1171253,1680109,Aurangabad,Sold
+VEH0319,Venue,Hatchback,Petrol,2024,2053185,1494576,Mumbai,Sold
+VEH0320,Creta,Sedan,Hybrid,2021,1302925,1464899,Nagpur,Available
+VEH0321,Harrier,Luxury,Electric,2026,896848,863503,Mumbai,Available
+VEH0322,Safari,Sedan,Diesel,2025,1120160,2816271,Nagpur,Available
+VEH0323,Venue,SUV,Electric,2021,1506152,2918292,Pune,Reserved
+VEH0324,Innova,Sedan,Petrol,2025,823923,2626393,Mumbai,Available
+VEH0325,Venue,Sedan,Hybrid,2025,1193812,931922,Aurangabad,Available
+VEH0326,Scorpio N,Luxury,Hybrid,2021,2217202,2979897,Mumbai,Available
+VEH0327,Safari,SUV,Hybrid,2022,1931907,1894416,Mumbai,Available
+VEH0328,Scorpio N,Sedan,Hybrid,2020,1665179,2585196,Pune,Available
+VEH0329,Innova,Compact SUV,Diesel,2022,2396615,2160121,Aurangabad,Reserved
+VEH0330,Nexon,Hatchback,Diesel,2022,2089804,2283959,Aurangabad,Available
+VEH0331,Safari,Sedan,Electric,2026,2227939,1043035,Nashik,Sold
+VEH0332,Nexon,SUV,Diesel,2023,1152168,2635115,Nashik,Available
+VEH0333,Creta,Sedan,Petrol,2023,1122696,2479466,Nashik,Available
+VEH0334,Creta,Hatchback,Petrol,2022,1321247,1510657,Pune,Available
+VEH0335,Nexon,SUV,Hybrid,2024,2234805,1606247,Mumbai,Available
+VEH0336,Creta,Luxury,Petrol,2026,549297,1289317,Aurangabad,Reserved
+VEH0337,Safari,SUV,Electric,2025,560107,958332,Aurangabad,Sold
+VEH0338,Fortuner,Luxury,Diesel,2023,844937,1351240,Mumbai,Available
+VEH0339,Thar,SUV,Diesel,2022,909898,721292,Aurangabad,Available
+VEH0340,Creta,Hatchback,Diesel,2026,2092486,690570,Mumbai,Available
+VEH0341,Creta,Hatchback,Petrol,2020,792552,1595791,Pune,Reserved
+VEH0342,Scorpio N,SUV,Diesel,2024,1164197,2820943,Pune,Sold
+VEH0343,Nexon,Sedan,Hybrid,2021,1695055,2141121,Pune,Sold
+VEH0344,XUV700,Hatchback,Hybrid,2022,1708957,2560299,Mumbai,Available
+VEH0345,Harrier,Luxury,Hybrid,2026,1641766,1484807,Mumbai,Available
+VEH0346,Venue,Luxury,Petrol,2022,1960687,2688140,Nagpur,Available
+VEH0347,Creta,Compact SUV,Diesel,2025,1276644,2019600,Aurangabad,Available
+VEH0348,Venue,Luxury,Petrol,2024,1766560,2844055,Aurangabad,Available
+VEH0349,Safari,Compact SUV,Diesel,2023,1024658,2586205,Nagpur,Available
+VEH0350,XUV700,SUV,Electric,2023,1924932,2497459,Nagpur,Available
+VEH0351,Harrier,SUV,Electric,2023,1286918,645708,Pune,Sold
+VEH0352,Nexon,SUV,Petrol,2021,2358770,2124616,Nagpur,Sold
+VEH0353,Thar,Sedan,Hybrid,2026,1050901,1815442,Mumbai,Available
+VEH0354,Harrier,Sedan,Petrol,2024,2316740,1970092,Nashik,Available
+VEH0355,Harrier,Compact SUV,Hybrid,2024,503196,2830844,Mumbai,Available
+VEH0356,Thar,Luxury,Diesel,2023,2049648,1557642,Nagpur,Sold
+VEH0357,Fortuner,Luxury,Hybrid,2023,2060767,653024,Aurangabad,Sold
+VEH0358,Nexon,SUV,Hybrid,2025,1774585,2051469,Mumbai,Sold
+VEH0359,Scorpio N,Hatchback,Diesel,2020,2435573,1823759,Aurangabad,Sold
+VEH0360,Venue,Sedan,Electric,2020,2411357,1142112,Mumbai,Available
+VEH0361,Creta,Sedan,Diesel,2022,1351271,1118534,Aurangabad,Available
+VEH0362,Harrier,SUV,Petrol,2022,1983708,2532159,Mumbai,Available
+VEH0363,Safari,Sedan,Petrol,2024,2081436,648926,Aurangabad,Available
+VEH0364,Thar,SUV,Petrol,2024,1006528,1816508,Nashik,Sold
+VEH0365,Venue,Compact SUV,Petrol,2021,1970017,2972271,Pune,Available
+VEH0366,XUV700,Luxury,Petrol,2021,1070141,2397613,Mumbai,Available
+VEH0367,Thar,Hatchback,Electric,2020,1187635,2512878,Nashik,Available
+VEH0368,XUV700,Luxury,Electric,2022,1358811,2418317,Pune,Reserved
+VEH0369,Nexon,Luxury,Hybrid,2020,2467185,963114,Mumbai,Available
+VEH0370,Harrier,Compact SUV,Petrol,2020,1664650,1083791,Nashik,Sold
+VEH0371,Safari,Sedan,Diesel,2022,2001688,2270930,Nashik,Available
+VEH0372,Creta,Hatchback,Petrol,2026,1067497,2758714,Nashik,Available
+VEH0373,XUV700,Sedan,Electric,2021,2038967,2650181,Nagpur,Available
+VEH0374,Venue,Luxury,Petrol,2025,1459991,1396266,Aurangabad,Sold
+VEH0375,Fortuner,SUV,Electric,2025,1959843,1334769,Pune,Available
+VEH0376,Nexon,Luxury,Hybrid,2025,2167108,631568,Aurangabad,Sold
+VEH0377,Fortuner,Sedan,Hybrid,2022,1256355,1397278,Aurangabad,Available
+VEH0378,Nexon,Luxury,Hybrid,2023,1802092,1261259,Aurangabad,Available
+VEH0379,Scorpio N,SUV,Electric,2023,2281336,1210326,Nashik,Reserved
+VEH0380,Venue,Compact SUV,Petrol,2023,1124588,1845749,Aurangabad,Available
+VEH0381,Fortuner,Sedan,Petrol,2024,2270897,1556277,Nagpur,Available
+VEH0382,Safari,Luxury,Diesel,2021,2001948,2826941,Mumbai,Sold
+VEH0383,Harrier,Sedan,Electric,2021,1925402,2018180,Nashik,Available
+VEH0384,Thar,Compact SUV,Diesel,2026,557175,1101994,Pune,Sold
+VEH0385,Creta,Luxury,Hybrid,2026,2472929,674723,Mumbai,Available
+VEH0386,Harrier,Luxury,Petrol,2024,1650127,2638842,Mumbai,Available
+VEH0387,Harrier,Sedan,Electric,2020,1305408,2476624,Mumbai,Available
+VEH0388,Nexon,Sedan,Diesel,2026,892761,2133017,Aurangabad,Sold
+VEH0389,Safari,SUV,Diesel,2025,2434802,1392515,Aurangabad,Available
+VEH0390,Nexon,Compact SUV,Diesel,2023,2319848,2316534,Nashik,Sold
+VEH0391,Innova,SUV,Petrol,2025,2059067,1993196,Aurangabad,Reserved
+VEH0392,XUV700,Luxury,Petrol,2023,1081154,1635211,Aurangabad,Available
+VEH0393,Creta,Sedan,Petrol,2025,617752,2789568,Aurangabad,Available
+VEH0394,XUV700,Luxury,Electric,2020,2382086,1247122,Nashik,Available
+VEH0395,Thar,Luxury,Petrol,2025,753564,2361331,Nashik,Available
+VEH0396,Innova,Hatchback,Electric,2025,793257,2477329,Nagpur,Available
+VEH0397,Venue,Hatchback,Diesel,2022,2319456,915315,Nagpur,Sold
+VEH0398,Thar,Luxury,Diesel,2025,2088265,750594,Nagpur,Reserved
+VEH0399,Thar,Sedan,Hybrid,2022,2478964,1320892,Nagpur,Reserved
+VEH0400,Scorpio N,Luxury,Petrol,2021,1764008,1682121,Mumbai,Sold
+VEH0401,Creta,Hatchback,Diesel,2024,1979355,785151,Mumbai,Sold
+VEH0402,Nexon,Sedan,Petrol,2025,665486,2732942,Nagpur,Available
+VEH0403,Safari,Luxury,Electric,2021,1171502,2814979,Nagpur,Sold
+VEH0404,XUV700,Compact SUV,Diesel,2026,1530114,796211,Pune,Sold
+VEH0405,Thar,Compact SUV,Petrol,2026,1270488,2436082,Mumbai,Available
+VEH0406,XUV700,Luxury,Diesel,2022,1882212,2837699,Pune,Reserved
+VEH0407,XUV700,Sedan,Diesel,2025,1759112,746192,Pune,Available
+VEH0408,Venue,Luxury,Petrol,2025,2279193,864130,Aurangabad,Sold
+VEH0409,Creta,Luxury,Diesel,2020,1625269,2413065,Nashik,Sold
+VEH0410,Creta,Hatchback,Diesel,2021,1583711,1362857,Mumbai,Reserved
+VEH0411,Fortuner,Compact SUV,Diesel,2023,965448,992977,Nagpur,Available
+VEH0412,Harrier,Hatchback,Diesel,2023,2362870,1912896,Nagpur,Sold
+VEH0413,Creta,Hatchback,Electric,2020,636262,1208546,Nashik,Available
+VEH0414,XUV700,Luxury,Diesel,2022,2143063,977332,Mumbai,Available
+VEH0415,Nexon,Hatchback,Hybrid,2023,2440374,684153,Nagpur,Sold
+VEH0416,XUV700,Compact SUV,Diesel,2023,504331,2365854,Nagpur,Available
+VEH0417,Nexon,Hatchback,Petrol,2026,2065976,1383930,Aurangabad,Sold
+VEH0418,Fortuner,Compact SUV,Hybrid,2026,1731834,1358272,Pune,Available
+VEH0419,Nexon,Hatchback,Electric,2024,2379656,1726018,Nagpur,Available
+VEH0420,Creta,Compact SUV,Hybrid,2021,1839269,2572690,Mumbai,Sold
+VEH0421,Venue,Hatchback,Hybrid,2022,712854,1908064,Nashik,Available
+VEH0422,Nexon,Hatchback,Hybrid,2025,1050049,678947,Aurangabad,Available
+VEH0423,XUV700,Sedan,Petrol,2021,1289694,2553980,Mumbai,Reserved
+VEH0424,Safari,Compact SUV,Petrol,2022,2053416,2793648,Aurangabad,Available
+VEH0425,Creta,Compact SUV,Petrol,2023,1468763,2375373,Pune,Sold
+VEH0426,Safari,Compact SUV,Electric,2024,1359004,1568410,Nagpur,Available
+VEH0427,Innova,SUV,Petrol,2021,1280080,1294934,Mumbai,Available
+VEH0428,Innova,Hatchback,Petrol,2023,684544,1640835,Nashik,Available
+VEH0429,XUV700,Compact SUV,Hybrid,2022,850002,2478292,Pune,Available
+VEH0430,Innova,SUV,Petrol,2021,1633243,869482,Pune,Available
+VEH0431,Harrier,Sedan,Diesel,2025,504677,1792148,Aurangabad,Available
+VEH0432,Fortuner,Compact SUV,Petrol,2021,704580,742617,Pune,Available
+VEH0433,Creta,Compact SUV,Electric,2023,630334,1868962,Mumbai,Available
+VEH0434,Safari,SUV,Electric,2021,2022657,1540325,Aurangabad,Available
+VEH0435,XUV700,Hatchback,Diesel,2025,2044360,2701847,Pune,Available
+VEH0436,Harrier,Sedan,Electric,2024,863581,1332426,Nashik,Available
+VEH0437,XUV700,Compact SUV,Electric,2024,1468121,1630120,Mumbai,Reserved
+VEH0438,Harrier,Hatchback,Hybrid,2023,911811,1634780,Nashik,Sold
+VEH0439,Innova,Sedan,Diesel,2022,2029251,2064123,Nashik,Sold
+VEH0440,Innova,Luxury,Hybrid,2023,2133012,2032002,Aurangabad,Available
+VEH0441,Nexon,Luxury,Hybrid,2024,2381934,2356608,Nagpur,Reserved
+VEH0442,Scorpio N,Sedan,Petrol,2020,1099559,1349045,Aurangabad,Sold
+VEH0443,XUV700,SUV,Diesel,2020,1058745,1717330,Mumbai,Sold
+VEH0444,Nexon,Sedan,Petrol,2021,1066819,1472109,Mumbai,Available
+VEH0445,Creta,Sedan,Petrol,2025,704335,987405,Aurangabad,Reserved
+VEH0446,Nexon,SUV,Hybrid,2026,966516,967482,Nagpur,Sold
+VEH0447,Thar,SUV,Electric,2026,2200891,1164365,Aurangabad,Sold
+VEH0448,Innova,Hatchback,Diesel,2026,694243,942059,Mumbai,Available
+VEH0449,Thar,Hatchback,Electric,2021,2061021,2308175,Nagpur,Available
+VEH0450,XUV700,SUV,Hybrid,2020,757231,1940389,Mumbai,Available
+VEH0451,Safari,Luxury,Hybrid,2024,1273589,2510155,Nagpur,Available
+VEH0452,Safari,Luxury,Hybrid,2021,2118635,2308086,Nagpur,Sold
+VEH0453,Creta,Sedan,Hybrid,2026,1117423,1281376,Aurangabad,Available
+VEH0454,Nexon,Compact SUV,Hybrid,2026,1090642,2315872,Aurangabad,Available
+VEH0455,Safari,Sedan,Hybrid,2023,1137031,2839260,Aurangabad,Available
+VEH0456,Harrier,Sedan,Electric,2026,1268741,1556740,Nagpur,Available
+VEH0457,Harrier,Compact SUV,Petrol,2025,2106756,1793669,Nagpur,Available
+VEH0458,Creta,SUV,Electric,2026,1750844,2810846,Mumbai,Sold
+VEH0459,Fortuner,Luxury,Diesel,2023,1416094,834456,Nashik,Available
+VEH0460,Innova,Sedan,Electric,2026,595057,2909231,Aurangabad,Available
+VEH0461,Nexon,Compact SUV,Hybrid,2025,1586985,1016460,Mumbai,Available
+VEH0462,XUV700,Hatchback,Electric,2024,746889,2104819,Mumbai,Available
+VEH0463,Venue,Sedan,Petrol,2021,927686,2418249,Pune,Available
+VEH0464,Venue,Luxury,Diesel,2025,649457,2820503,Aurangabad,Sold
+VEH0465,Venue,SUV,Electric,2023,1965088,901129,Mumbai,Sold
+VEH0466,Safari,Sedan,Petrol,2021,2453574,1621480,Pune,Sold
+VEH0467,Fortuner,Sedan,Electric,2021,823860,2567582,Aurangabad,Sold
+VEH0468,Fortuner,Compact SUV,Diesel,2023,1375584,1440268,Nagpur,Available
+VEH0469,Nexon,Hatchback,Electric,2020,1574958,2534722,Pune,Reserved
+VEH0470,Nexon,Hatchback,Hybrid,2026,576675,2176634,Nagpur,Sold
+VEH0471,Fortuner,SUV,Electric,2025,1515100,1429297,Nashik,Reserved
+VEH0472,Creta,Luxury,Petrol,2023,1046707,2750963,Nashik,Available
+VEH0473,Nexon,SUV,Electric,2024,1510825,2963297,Nashik,Reserved
+VEH0474,Creta,Sedan,Petrol,2022,581238,652635,Nashik,Sold
+VEH0475,Thar,Sedan,Diesel,2023,1542536,620946,Mumbai,Sold
+VEH0476,Harrier,Hatchback,Electric,2026,1774401,1583638,Nashik,Available
+VEH0477,Innova,Luxury,Diesel,2026,2243227,2001823,Mumbai,Sold
+VEH0478,Nexon,Compact SUV,Diesel,2021,774541,2661892,Mumbai,Reserved
+VEH0479,Fortuner,Luxury,Electric,2021,1868608,2077310,Aurangabad,Sold
+VEH0480,Harrier,Sedan,Petrol,2023,1583745,696748,Mumbai,Available
+VEH0481,Harrier,Compact SUV,Diesel,2022,1086470,2048598,Mumbai,Reserved
+VEH0482,Scorpio N,Luxury,Diesel,2023,1378908,1229021,Nashik,Available
+VEH0483,Fortuner,Luxury,Electric,2022,2377257,1558395,Mumbai,Available
+VEH0484,Innova,Compact SUV,Electric,2022,1707989,1515767,Nagpur,Available
+VEH0485,Fortuner,Sedan,Electric,2026,2410611,901364,Nashik,Reserved
+VEH0486,Nexon,Luxury,Electric,2026,677216,1927878,Pune,Available
+VEH0487,XUV700,Compact SUV,Electric,2026,954988,2852412,Nashik,Available
+VEH0488,Thar,Sedan,Hybrid,2024,579360,2709571,Mumbai,Sold
+VEH0489,Creta,Compact SUV,Electric,2026,2086308,981856,Nagpur,Sold
+VEH0490,XUV700,Compact SUV,Petrol,2025,938863,2311909,Nashik,Available
+VEH0491,Thar,Luxury,Diesel,2021,623662,1363361,Nagpur,Reserved
+VEH0492,XUV700,Sedan,Petrol,2021,2318352,984793,Pune,Reserved
+VEH0493,Creta,Luxury,Petrol,2022,1647419,1648025,Pune,Available
+VEH0494,Safari,SUV,Hybrid,2021,1297406,2261127,Aurangabad,Available
+VEH0495,Fortuner,SUV,Electric,2020,1136438,659155,Aurangabad,Available
+VEH0496,XUV700,Sedan,Diesel,2022,1980175,2173780,Nashik,Available
+VEH0497,Nexon,Compact SUV,Petrol,2021,2329484,1062326,Aurangabad,Available
+VEH0498,Innova,Luxury,Electric,2020,2167690,2977086,Nagpur,Reserved
+VEH0499,Venue,Luxury,Electric,2024,974768,1076377,Aurangabad,Sold
+VEH0500,Nexon,Sedan,Hybrid,2021,2432656,998422,Nagpur,Available
+VEH0501,Creta,Sedan,Hybrid,2020,725121,721937,Aurangabad,Available
+VEH0502,Innova,SUV,Hybrid,2023,2469036,1733629,Aurangabad,Available
+VEH0503,Nexon,Hatchback,Diesel,2025,1425581,978355,Aurangabad,Available
+VEH0504,Harrier,Sedan,Petrol,2023,1322922,2491369,Mumbai,Available
+VEH0505,Fortuner,Hatchback,Hybrid,2020,2314299,1948416,Mumbai,Sold
+VEH0506,Innova,Sedan,Hybrid,2022,1149001,2275259,Aurangabad,Reserved
+VEH0507,Harrier,Compact SUV,Hybrid,2026,1604188,1639474,Nagpur,Available
+VEH0508,Nexon,Compact SUV,Petrol,2026,1124762,2559129,Nashik,Sold
+VEH0509,Thar,SUV,Petrol,2026,1846879,1149391,Pune,Available
+VEH0510,Scorpio N,SUV,Hybrid,2022,2112574,1027479,Mumbai,Sold
+VEH0511,Thar,Hatchback,Hybrid,2021,1501040,2430641,Aurangabad,Available
+VEH0512,Fortuner,Sedan,Electric,2026,1431310,2118413,Pune,Available
+VEH0513,Innova,Luxury,Hybrid,2023,2185960,1960764,Mumbai,Reserved
+VEH0514,Innova,SUV,Diesel,2022,709417,2230594,Nashik,Available
+VEH0515,Fortuner,Luxury,Diesel,2022,711463,2380192,Nagpur,Sold
+VEH0516,Harrier,Luxury,Hybrid,2026,1393844,1725832,Aurangabad,Available
+VEH0517,Scorpio N,Sedan,Petrol,2023,2167788,2196436,Nashik,Available
+VEH0518,Nexon,Hatchback,Electric,2024,768602,1162834,Mumbai,Available
+VEH0519,Creta,Sedan,Petrol,2022,2466001,1440597,Aurangabad,Available
+VEH0520,Thar,SUV,Hybrid,2026,797668,1450122,Pune,Sold
+VEH0521,Thar,Luxury,Diesel,2025,1162213,1046880,Nagpur,Available
+VEH0522,Venue,Sedan,Electric,2020,1851197,1330559,Mumbai,Sold
+VEH0523,Scorpio N,Sedan,Petrol,2021,1842942,1121727,Nagpur,Sold
+VEH0524,Creta,Sedan,Petrol,2022,1042608,2734100,Aurangabad,Sold
+VEH0525,Thar,SUV,Hybrid,2025,594154,2462015,Nashik,Available
+VEH0526,Creta,Hatchback,Electric,2025,1076531,2273683,Nagpur,Reserved
+VEH0527,Nexon,Sedan,Diesel,2022,2249551,2132713,Pune,Available
+VEH0528,Innova,SUV,Hybrid,2024,910568,1146312,Mumbai,Available
+VEH0529,Creta,Luxury,Electric,2020,2145697,2416344,Pune,Available
+VEH0530,Thar,Compact SUV,Petrol,2021,593476,2605464,Nagpur,Available
+VEH0531,Harrier,SUV,Hybrid,2022,614560,1882322,Nashik,Available
+VEH0532,Scorpio N,Compact SUV,Petrol,2021,1420707,1011373,Nashik,Sold
+VEH0533,Fortuner,Sedan,Petrol,2023,1849987,2143912,Pune,Available
+VEH0534,XUV700,Sedan,Hybrid,2025,2110805,2305692,Aurangabad,Available
+VEH0535,Safari,SUV,Hybrid,2025,1369241,1608507,Aurangabad,Sold
+VEH0536,Safari,Compact SUV,Hybrid,2022,1049656,1226776,Nashik,Available
+VEH0537,XUV700,Sedan,Hybrid,2022,2412194,2361987,Pune,Available
+VEH0538,Creta,Luxury,Hybrid,2023,1841704,2928925,Pune,Available
+VEH0539,Scorpio N,Hatchback,Petrol,2024,1983733,1582099,Pune,Sold
+VEH0540,Creta,Hatchback,Diesel,2022,1752566,2150642,Nagpur,Available
+VEH0541,Fortuner,Sedan,Diesel,2025,1994475,2391825,Aurangabad,Available
+VEH0542,Scorpio N,Compact SUV,Hybrid,2021,1806057,1116031,Aurangabad,Available
+VEH0543,XUV700,Sedan,Petrol,2020,500801,647367,Nagpur,Sold
+VEH0544,Creta,Compact SUV,Diesel,2026,1130826,2411408,Mumbai,Sold
+VEH0545,Venue,Luxury,Diesel,2021,1398633,2101604,Nagpur,Sold
+VEH0546,Thar,Compact SUV,Diesel,2024,2382973,2232748,Pune,Available
+VEH0547,Harrier,Sedan,Petrol,2020,1109557,1268640,Nagpur,Available
+VEH0548,Innova,Luxury,Hybrid,2021,2326629,964716,Pune,Available
+VEH0549,Harrier,SUV,Hybrid,2021,1427473,1733397,Nashik,Available
+VEH0550,Fortuner,Hatchback,Hybrid,2023,798113,2256447,Pune,Available
+VEH0551,Creta,Sedan,Electric,2026,2024061,844697,Aurangabad,Available
+VEH0552,Nexon,Sedan,Electric,2024,2498529,1658783,Nagpur,Available
+VEH0553,Scorpio N,Sedan,Electric,2025,591679,1326487,Pune,Sold
+VEH0554,Creta,Luxury,Petrol,2023,1181065,1676333,Mumbai,Available
+VEH0555,Scorpio N,SUV,Diesel,2020,2264239,1054623,Nashik,Sold
+VEH0556,Innova,Compact SUV,Diesel,2026,1839083,1910646,Mumbai,Available
+VEH0557,Venue,SUV,Petrol,2025,1710368,641340,Mumbai,Available
+VEH0558,Harrier,Luxury,Petrol,2023,1427476,2940107,Mumbai,Available
+VEH0559,Thar,Sedan,Hybrid,2026,2106215,1569738,Nashik,Available
+VEH0560,Innova,Hatchback,Hybrid,2024,2183887,1492743,Nashik,Available
+VEH0561,Innova,Sedan,Electric,2022,2240081,2614751,Nashik,Available
+VEH0562,Harrier,Compact SUV,Electric,2022,1112236,2248184,Nashik,Reserved
+VEH0563,Innova,Hatchback,Petrol,2020,2293550,2013285,Mumbai,Sold
+VEH0564,Nexon,Sedan,Electric,2022,1767764,1930657,Aurangabad,Available
+VEH0565,Nexon,Hatchback,Diesel,2023,2391243,1564211,Aurangabad,Sold
+VEH0566,Safari,SUV,Petrol,2020,776999,1921939,Nashik,Sold
+VEH0567,Safari,Luxury,Petrol,2025,929385,1657975,Nagpur,Sold
+VEH0568,Nexon,Sedan,Diesel,2024,1810253,1545161,Pune,Sold
+VEH0569,XUV700,Compact SUV,Hybrid,2020,677476,1406479,Nagpur,Available
+VEH0570,Venue,SUV,Hybrid,2025,1699217,2928767,Nagpur,Available
+VEH0571,Scorpio N,Sedan,Diesel,2020,1149362,1225219,Nagpur,Available
+VEH0572,Venue,SUV,Diesel,2021,2332942,2835004,Aurangabad,Available
+VEH0573,Fortuner,Compact SUV,Electric,2021,1078725,2397555,Pune,Available
+VEH0574,Innova,Sedan,Petrol,2020,656810,653010,Nagpur,Available
+VEH0575,Thar,Compact SUV,Electric,2026,1424276,2211029,Nashik,Reserved
+VEH0576,Innova,Hatchback,Diesel,2022,1638986,1922248,Aurangabad,Reserved
+VEH0577,Venue,Compact SUV,Electric,2021,1568307,1507272,Nashik,Sold
+VEH0578,Nexon,Hatchback,Diesel,2026,1165491,780680,Nashik,Sold
+VEH0579,Harrier,Sedan,Electric,2026,1352756,2210000,Nagpur,Reserved
+VEH0580,Fortuner,Hatchback,Electric,2024,685169,1996728,Nashik,Available
+VEH0581,Nexon,Sedan,Hybrid,2025,2416728,1136364,Pune,Available
+VEH0582,Venue,Sedan,Diesel,2023,2431441,2558919,Nashik,Available
+VEH0583,Harrier,Luxury,Electric,2021,765033,2328719,Nagpur,Sold
+VEH0584,Thar,Sedan,Petrol,2020,1033857,1503057,Nashik,Available
+VEH0585,Venue,Hatchback,Electric,2022,2422201,2350652,Aurangabad,Sold
+VEH0586,Scorpio N,Luxury,Electric,2023,1755325,2223162,Aurangabad,Available
+VEH0587,Creta,Luxury,Petrol,2025,1633768,669835,Aurangabad,Available
+VEH0588,Harrier,Sedan,Diesel,2026,2327693,1263478,Mumbai,Sold
+VEH0589,Venue,Compact SUV,Hybrid,2025,1635730,1902970,Aurangabad,Available
+VEH0590,Nexon,Compact SUV,Hybrid,2021,708542,1590993,Aurangabad,Available
+VEH0591,Scorpio N,Luxury,Hybrid,2025,1656649,2800240,Mumbai,Available
+VEH0592,XUV700,Sedan,Petrol,2025,1768470,2188049,Aurangabad,Available
+VEH0593,Harrier,Compact SUV,Electric,2022,1019235,1559296,Nagpur,Sold
+VEH0594,Scorpio N,Sedan,Diesel,2026,1294044,2413948,Aurangabad,Available
+VEH0595,Nexon,Sedan,Electric,2022,2124508,1813575,Aurangabad,Available
+VEH0596,Venue,Luxury,Hybrid,2022,2104933,862530,Mumbai,Available
+VEH0597,Innova,Luxury,Electric,2020,2416749,2114520,Nagpur,Sold
+VEH0598,Thar,SUV,Petrol,2025,920547,2642361,Nashik,Available
+VEH0599,Innova,Compact SUV,Petrol,2025,1342329,817767,Pune,Sold
+VEH0600,Creta,Compact SUV,Diesel,2025,1693582,1709970,Nagpur,Sold
+VEH0601,Scorpio N,Compact SUV,Diesel,2024,1951887,2288241,Nashik,Available
+VEH0602,Creta,Hatchback,Hybrid,2022,2033286,1246004,Nagpur,Sold
+VEH0603,Thar,Sedan,Diesel,2023,1388976,787486,Nashik,Sold
+VEH0604,Scorpio N,Luxury,Electric,2021,2091570,2228782,Nashik,Available
+VEH0605,Safari,Compact SUV,Petrol,2026,674588,2026360,Nagpur,Available
+VEH0606,Nexon,SUV,Petrol,2023,2176466,2333391,Mumbai,Reserved
+VEH0607,Scorpio N,Compact SUV,Petrol,2026,2038800,966590,Nagpur,Sold
+VEH0608,Nexon,Sedan,Diesel,2020,1845349,694702,Nagpur,Available
+VEH0609,Innova,Sedan,Petrol,2020,1988702,2802661,Nashik,Available
+VEH0610,Fortuner,Luxury,Petrol,2026,2030332,955752,Pune,Sold
+VEH0611,Harrier,Hatchback,Petrol,2025,624746,1762886,Nashik,Sold
+VEH0612,Fortuner,Luxury,Hybrid,2023,1044719,1158910,Aurangabad,Sold
+VEH0613,Venue,Compact SUV,Hybrid,2025,1736381,2807087,Nagpur,Available
+VEH0614,Harrier,SUV,Diesel,2024,2112952,2957592,Nagpur,Sold
+VEH0615,Harrier,Luxury,Petrol,2020,2248071,1558101,Mumbai,Available
+VEH0616,XUV700,Hatchback,Diesel,2020,1533290,1296314,Nashik,Available
+VEH0617,Harrier,Luxury,Petrol,2023,931231,669519,Mumbai,Sold
+VEH0618,Thar,Sedan,Petrol,2020,1255398,1311475,Nagpur,Reserved
+VEH0619,Fortuner,Compact SUV,Petrol,2024,1055673,1560655,Nashik,Available
+VEH0620,Innova,Compact SUV,Diesel,2024,832343,1796688,Nashik,Available
+VEH0621,Nexon,Compact SUV,Diesel,2024,1849397,2741924,Aurangabad,Sold
+VEH0622,Venue,Compact SUV,Petrol,2021,1666680,2819583,Aurangabad,Available
+VEH0623,Harrier,Compact SUV,Electric,2024,1561394,2892056,Pune,Sold
+VEH0624,Venue,Compact SUV,Diesel,2024,981438,758988,Aurangabad,Sold
+VEH0625,Innova,SUV,Hybrid,2021,825145,2461380,Nashik,Available
+VEH0626,Venue,Hatchback,Diesel,2025,655049,2627787,Aurangabad,Reserved
+VEH0627,Innova,Compact SUV,Petrol,2022,1074120,639080,Pune,Sold
+VEH0628,Harrier,Hatchback,Electric,2020,2375939,706242,Nagpur,Sold
+VEH0629,Innova,Compact SUV,Petrol,2024,1108278,1429154,Aurangabad,Sold
+VEH0630,Harrier,Luxury,Hybrid,2020,1758542,2258069,Nashik,Sold
+VEH0631,XUV700,Compact SUV,Diesel,2023,1620780,1527281,Nagpur,Available
+VEH0632,XUV700,Sedan,Diesel,2020,545784,767403,Nashik,Available
+VEH0633,Innova,SUV,Petrol,2026,2441313,856392,Nagpur,Sold
+VEH0634,XUV700,Luxury,Petrol,2025,1558497,620968,Nashik,Available
+VEH0635,Nexon,Luxury,Hybrid,2021,2369967,2184156,Aurangabad,Available
+VEH0636,Nexon,Sedan,Electric,2020,2367336,1990179,Aurangabad,Sold
+VEH0637,XUV700,Compact SUV,Hybrid,2020,2474939,2257057,Pune,Sold
+VEH0638,XUV700,SUV,Electric,2020,1804140,1454082,Nagpur,Available
+VEH0639,Safari,Luxury,Diesel,2022,1113794,2141773,Pune,Sold
+VEH0640,Safari,SUV,Electric,2022,1622984,1346470,Mumbai,Sold
+VEH0641,Harrier,Luxury,Electric,2023,2196716,2532893,Aurangabad,Available
+VEH0642,Innova,Compact SUV,Diesel,2021,2288702,753329,Nagpur,Sold
+VEH0643,Creta,Luxury,Diesel,2020,2099572,1749164,Pune,Available
+VEH0644,Creta,Luxury,Diesel,2020,2091711,2172762,Pune,Available
+VEH0645,XUV700,Hatchback,Hybrid,2020,2128853,2518517,Mumbai,Available
+VEH0646,Venue,Compact SUV,Diesel,2020,2460391,2395209,Pune,Available
+VEH0647,XUV700,Sedan,Petrol,2022,1553498,2161128,Nashik,Available
+VEH0648,Safari,Sedan,Diesel,2025,963144,1911414,Aurangabad,Sold
+VEH0649,Harrier,Compact SUV,Diesel,2025,1600911,615588,Pune,Sold
+VEH0650,XUV700,Sedan,Diesel,2023,2461921,1057301,Pune,Available
+VEH0651,Fortuner,Compact SUV,Electric,2026,2479621,2942608,Mumbai,Sold
+VEH0652,Venue,Sedan,Hybrid,2024,1305983,1130992,Nashik,Available
+VEH0653,Fortuner,Hatchback,Diesel,2021,1699029,1688712,Pune,Available
+VEH0654,Harrier,Sedan,Hybrid,2025,1399751,647361,Aurangabad,Sold
+VEH0655,Harrier,Luxury,Petrol,2026,817817,2839665,Aurangabad,Available
+VEH0656,Nexon,Compact SUV,Petrol,2020,2436539,614677,Pune,Available
+VEH0657,Scorpio N,SUV,Diesel,2025,522948,2256455,Nashik,Sold
+VEH0658,Fortuner,SUV,Petrol,2023,1116552,2558970,Aurangabad,Available
+VEH0659,Nexon,Compact SUV,Hybrid,2024,559072,1977984,Aurangabad,Sold
+VEH0660,Safari,Hatchback,Electric,2025,1878280,2246032,Nashik,Available
+VEH0661,Thar,Sedan,Diesel,2023,2286185,2315979,Nashik,Available
+VEH0662,Venue,Hatchback,Petrol,2022,2206422,2769091,Pune,Available
+VEH0663,Thar,SUV,Hybrid,2024,566691,2490252,Nagpur,Available
+VEH0664,Innova,Compact SUV,Hybrid,2023,1165442,2444348,Mumbai,Available
+VEH0665,Safari,Compact SUV,Petrol,2026,2437789,1359848,Nagpur,Available
+VEH0666,Safari,Hatchback,Hybrid,2025,1894825,2009277,Nagpur,Sold
+VEH0667,Thar,Hatchback,Hybrid,2022,507086,1783750,Aurangabad,Reserved
+VEH0668,Fortuner,Sedan,Diesel,2026,889962,2192023,Nashik,Available
+VEH0669,Scorpio N,Luxury,Hybrid,2023,1092141,722366,Aurangabad,Available
+VEH0670,Fortuner,Luxury,Petrol,2023,1912645,2893316,Mumbai,Available
+VEH0671,Thar,Sedan,Diesel,2026,1880747,1392644,Pune,Reserved
+VEH0672,Innova,Luxury,Petrol,2025,1826636,2139152,Mumbai,Reserved
+VEH0673,Fortuner,SUV,Electric,2024,1301680,1423837,Aurangabad,Available
+VEH0674,Creta,Luxury,Petrol,2022,2359234,992776,Aurangabad,Sold
+VEH0675,Fortuner,Sedan,Petrol,2020,1442529,1987781,Aurangabad,Available
+VEH0676,Harrier,Luxury,Diesel,2021,1263210,956440,Aurangabad,Available
+VEH0677,Nexon,Compact SUV,Hybrid,2024,1072668,1441618,Nagpur,Available
+VEH0678,Venue,Hatchback,Petrol,2022,2342856,1561743,Pune,Available
+VEH0679,Fortuner,SUV,Diesel,2026,2087138,2396929,Nagpur,Available
+VEH0680,Scorpio N,Compact SUV,Electric,2023,1865265,1134820,Aurangabad,Available
+VEH0681,Scorpio N,Compact SUV,Diesel,2026,2332979,2907278,Nashik,Sold
+VEH0682,Fortuner,Sedan,Diesel,2022,1645070,1589516,Nagpur,Available
+VEH0683,XUV700,Hatchback,Hybrid,2026,615981,1635340,Aurangabad,Available
+VEH0684,Safari,Hatchback,Petrol,2026,666305,703021,Aurangabad,Available
+VEH0685,Fortuner,SUV,Electric,2021,516304,2611562,Pune,Available
+VEH0686,Safari,Sedan,Diesel,2025,1531477,600209,Mumbai,Available
+VEH0687,Creta,SUV,Petrol,2021,1822014,822071,Nagpur,Available
+VEH0688,Thar,Luxury,Petrol,2020,788569,1853790,Nagpur,Available
+VEH0689,Creta,Compact SUV,Diesel,2020,1224071,1758496,Nagpur,Available
+VEH0690,Fortuner,SUV,Petrol,2021,1523657,1979404,Aurangabad,Available
+VEH0691,Scorpio N,Compact SUV,Diesel,2024,1659353,1878720,Pune,Available
+VEH0692,XUV700,Sedan,Diesel,2024,1510815,816194,Aurangabad,Sold
+VEH0693,Innova,Luxury,Diesel,2026,902641,2880163,Aurangabad,Sold
+VEH0694,Safari,Sedan,Electric,2026,2164413,607399,Nashik,Available
+VEH0695,Nexon,Luxury,Diesel,2023,1117752,2162818,Pune,Available
+VEH0696,Safari,Luxury,Hybrid,2020,1462494,1542621,Nagpur,Available
+VEH0697,Harrier,Compact SUV,Petrol,2023,2179612,2795814,Mumbai,Available
+VEH0698,Venue,Sedan,Electric,2020,2015538,1262858,Nagpur,Available
+VEH0699,Fortuner,Sedan,Petrol,2021,2403303,2537834,Aurangabad,Available
+VEH0700,Creta,SUV,Electric,2024,1302523,1372592,Pune,Available
+VEH0701,Nexon,Sedan,Hybrid,2026,2454951,1634023,Pune,Reserved
+VEH0702,Scorpio N,SUV,Electric,2024,1802750,1396060,Pune,Available
+VEH0703,Scorpio N,Hatchback,Electric,2021,1155362,993545,Nashik,Available
+VEH0704,Scorpio N,Hatchback,Electric,2023,1802466,900763,Nagpur,Available
+VEH0705,Innova,Hatchback,Petrol,2023,1074699,1655608,Nashik,Reserved
+VEH0706,Harrier,Sedan,Diesel,2022,934174,1507555,Mumbai,Sold
+VEH0707,Scorpio N,Sedan,Petrol,2026,1807477,2164458,Aurangabad,Available
+VEH0708,Scorpio N,SUV,Diesel,2026,595696,2521166,Nashik,Sold
+VEH0709,Fortuner,Luxury,Petrol,2026,1176067,2266984,Nashik,Available
+VEH0710,Harrier,SUV,Hybrid,2020,1170608,647850,Aurangabad,Sold
+VEH0711,XUV700,Hatchback,Hybrid,2023,2144173,2177586,Pune,Sold
+VEH0712,XUV700,SUV,Electric,2021,2282258,879916,Aurangabad,Available
+VEH0713,Harrier,Luxury,Hybrid,2023,1469224,948249,Nagpur,Sold
+VEH0714,Venue,Sedan,Electric,2024,1170397,1034895,Aurangabad,Available
+VEH0715,Innova,SUV,Diesel,2020,567421,1586275,Pune,Available
+VEH0716,Nexon,Hatchback,Hybrid,2026,736436,604576,Aurangabad,Available
+VEH0717,Safari,Hatchback,Diesel,2025,2023659,2010124,Nashik,Sold
+VEH0718,Fortuner,Sedan,Petrol,2022,1851332,2214340,Mumbai,Available
+VEH0719,Thar,SUV,Diesel,2020,981247,2072077,Nashik,Available
+VEH0720,XUV700,Luxury,Petrol,2024,2086314,1410586,Mumbai,Sold
+VEH0721,Harrier,Sedan,Diesel,2026,1558067,2711591,Aurangabad,Available
+VEH0722,Nexon,SUV,Diesel,2024,617026,2028931,Nagpur,Available
+VEH0723,Harrier,Compact SUV,Hybrid,2024,574804,2199826,Aurangabad,Available
+VEH0724,Safari,Hatchback,Diesel,2026,2060238,2620014,Pune,Available
+VEH0725,Nexon,Luxury,Hybrid,2024,1379725,1948483,Aurangabad,Available
+VEH0726,XUV700,Luxury,Hybrid,2021,2192362,716189,Mumbai,Available
+VEH0727,Scorpio N,Luxury,Electric,2022,1262803,1758866,Nashik,Reserved
+VEH0728,Harrier,Hatchback,Electric,2025,2472871,1581598,Nagpur,Sold
+VEH0729,Thar,SUV,Petrol,2024,2440483,1405896,Aurangabad,Available
+VEH0730,XUV700,Sedan,Diesel,2024,1314746,1559540,Aurangabad,Available
+VEH0731,Creta,SUV,Petrol,2023,2386891,2821132,Nashik,Available
+VEH0732,Thar,Sedan,Diesel,2022,987335,2924173,Nagpur,Sold
+VEH0733,Venue,Luxury,Electric,2020,1533061,1341165,Aurangabad,Available
+VEH0734,Innova,SUV,Electric,2022,1897806,631541,Aurangabad,Available
+VEH0735,XUV700,Luxury,Diesel,2022,1220989,1075759,Mumbai,Sold
+VEH0736,Scorpio N,Compact SUV,Diesel,2026,1912011,729188,Mumbai,Available
+VEH0737,XUV700,Luxury,Electric,2026,1790799,808150,Pune,Available
+VEH0738,Safari,Luxury,Electric,2026,1034255,2458777,Nashik,Sold
+VEH0739,Nexon,Sedan,Petrol,2025,1761402,2916225,Nagpur,Sold
+VEH0740,Harrier,Compact SUV,Electric,2022,1853940,1080620,Aurangabad,Available
+VEH0741,Nexon,Luxury,Diesel,2025,2278099,1144444,Aurangabad,Sold
+VEH0742,Nexon,Luxury,Petrol,2024,2471027,1341196,Pune,Available
+VEH0743,XUV700,Compact SUV,Diesel,2026,2243355,2092273,Aurangabad,Sold
+VEH0744,Safari,Compact SUV,Hybrid,2024,1866851,1268795,Nashik,Available
+VEH0745,Harrier,SUV,Petrol,2026,981930,1325010,Pune,Sold
+VEH0746,Harrier,Sedan,Diesel,2021,528876,2602215,Nashik,Reserved
+VEH0747,Nexon,Compact SUV,Electric,2025,2292380,1722207,Pune,Reserved
+VEH0748,Venue,Compact SUV,Hybrid,2025,1387880,1424341,Aurangabad,Reserved
+VEH0749,Innova,Hatchback,Diesel,2020,2223907,909799,Pune,Available
+VEH0750,Safari,Compact SUV,Petrol,2023,1480043,1027557,Mumbai,Available
+VEH0751,Venue,Sedan,Diesel,2022,729192,2415599,Nagpur,Available
+VEH0752,Fortuner,Luxury,Hybrid,2020,1859948,2765456,Aurangabad,Sold
+VEH0753,Fortuner,Luxury,Petrol,2025,1803343,965750,Nagpur,Sold
+VEH0754,Thar,Luxury,Hybrid,2020,2409503,2293802,Aurangabad,Available
+VEH0755,Nexon,Luxury,Diesel,2021,752313,1084103,Nagpur,Reserved
+VEH0756,Harrier,Hatchback,Electric,2023,1576837,2752259,Mumbai,Sold
+VEH0757,XUV700,Compact SUV,Electric,2025,1655177,2305096,Nagpur,Reserved
+VEH0758,Harrier,Luxury,Diesel,2025,1609836,860933,Pune,Sold
+VEH0759,Harrier,SUV,Diesel,2022,2046790,2277044,Nagpur,Available
+VEH0760,Scorpio N,Luxury,Diesel,2026,2023163,2979220,Aurangabad,Available
+VEH0761,Harrier,Compact SUV,Petrol,2023,1502297,2384210,Nashik,Available
+VEH0762,Thar,Luxury,Hybrid,2021,1945138,1604059,Nagpur,Available
+VEH0763,Venue,Hatchback,Hybrid,2024,1513847,2344919,Nagpur,Sold
+VEH0764,Fortuner,Sedan,Hybrid,2020,2037746,1628719,Nagpur,Sold
+VEH0765,Harrier,Sedan,Diesel,2022,2129040,2186987,Aurangabad,Sold
+VEH0766,Harrier,Compact SUV,Hybrid,2025,814444,1431710,Nagpur,Sold
+VEH0767,Scorpio N,Sedan,Diesel,2024,642412,2532919,Aurangabad,Available
+VEH0768,Safari,Sedan,Petrol,2021,2066137,2656370,Aurangabad,Available
+VEH0769,XUV700,SUV,Electric,2023,1319444,2749151,Nashik,Available
+VEH0770,Safari,Compact SUV,Diesel,2020,2239329,2466161,Pune,Available
+VEH0771,XUV700,Compact SUV,Diesel,2022,2175017,2403713,Aurangabad,Available
+VEH0772,Innova,Sedan,Electric,2025,2016925,2210520,Mumbai,Available
+VEH0773,Harrier,Sedan,Electric,2025,2491637,2898739,Nagpur,Available
+VEH0774,Scorpio N,Sedan,Petrol,2024,2408281,2433451,Mumbai,Available
+VEH0775,Creta,Hatchback,Hybrid,2024,1398760,863356,Nagpur,Sold
+VEH0776,Nexon,Luxury,Diesel,2020,2445312,2837225,Nashik,Available
+VEH0777,Fortuner,Hatchback,Hybrid,2023,868781,1727360,Aurangabad,Available
+VEH0778,Venue,Compact SUV,Diesel,2021,1172636,943288,Pune,Available
+VEH0779,Fortuner,SUV,Petrol,2026,1865359,2602507,Aurangabad,Reserved
+VEH0780,Venue,Luxury,Electric,2023,884083,1709736,Nagpur,Available
+VEH0781,Innova,SUV,Petrol,2023,1031598,2970011,Pune,Available
+VEH0782,Safari,Compact SUV,Electric,2023,2239103,1183072,Aurangabad,Sold
+VEH0783,Thar,Compact SUV,Hybrid,2026,1913664,2010364,Pune,Available
+VEH0784,Harrier,SUV,Hybrid,2020,978096,1958293,Nagpur,Reserved
+VEH0785,Creta,SUV,Petrol,2026,2214327,2511128,Nashik,Available
+VEH0786,Venue,SUV,Electric,2020,1670589,1162193,Nashik,Available
+VEH0787,Nexon,Compact SUV,Petrol,2026,681693,1539077,Aurangabad,Available
+VEH0788,Venue,Sedan,Electric,2021,1166252,1253939,Mumbai,Sold
+VEH0789,Thar,SUV,Electric,2023,2411741,699596,Nagpur,Available
+VEH0790,Fortuner,Luxury,Hybrid,2020,1233946,2451579,Aurangabad,Available
+VEH0791,Scorpio N,Compact SUV,Hybrid,2026,1453646,2663356,Aurangabad,Available
+VEH0792,Fortuner,Hatchback,Electric,2021,938895,1646072,Nashik,Available
+VEH0793,Innova,Hatchback,Electric,2026,672687,1274502,Pune,Available
+VEH0794,Scorpio N,Luxury,Electric,2025,1727201,2705777,Nagpur,Sold
+VEH0795,Fortuner,Sedan,Hybrid,2021,1657840,1949919,Pune,Sold
+VEH0796,Nexon,SUV,Hybrid,2023,1103359,1009142,Nagpur,Available
+VEH0797,Fortuner,Compact SUV,Diesel,2022,1196362,2990514,Mumbai,Available
+VEH0798,Nexon,SUV,Electric,2023,1933331,2348408,Nashik,Sold
+VEH0799,Nexon,Compact SUV,Diesel,2022,1619234,1771758,Mumbai,Available
+VEH0800,Scorpio N,Hatchback,Electric,2021,2082716,1681781,Aurangabad,Available
+VEH0801,Safari,SUV,Hybrid,2025,767531,2726869,Nashik,Available
+VEH0802,XUV700,Luxury,Diesel,2025,1938291,1542639,Aurangabad,Sold
+VEH0803,Harrier,Sedan,Diesel,2020,2432303,1591993,Mumbai,Reserved
+VEH0804,Venue,Luxury,Petrol,2025,1154669,1949282,Nagpur,Sold
+VEH0805,XUV700,Sedan,Electric,2024,1523439,2110902,Aurangabad,Available
+VEH0806,Thar,SUV,Hybrid,2021,802138,2717321,Pune,Available
+VEH0807,Safari,SUV,Petrol,2020,734484,1577362,Nagpur,Sold
+VEH0808,XUV700,Sedan,Petrol,2025,1927632,702537,Nagpur,Available
+VEH0809,Scorpio N,Hatchback,Electric,2021,926941,2419201,Mumbai,Reserved
+VEH0810,Thar,Compact SUV,Petrol,2023,2276618,2967303,Mumbai,Reserved
+VEH0811,Creta,Luxury,Electric,2025,1155920,1501347,Nashik,Available
+VEH0812,Safari,Luxury,Petrol,2026,886354,1880280,Nashik,Reserved
+VEH0813,XUV700,Luxury,Electric,2022,1342997,1952507,Pune,Available
+VEH0814,Thar,SUV,Hybrid,2021,1812032,2378727,Nagpur,Sold
+VEH0815,Creta,Luxury,Electric,2020,1435709,1392214,Pune,Available
+VEH0816,Fortuner,Compact SUV,Electric,2023,888026,1191058,Pune,Available
+VEH0817,Thar,Compact SUV,Diesel,2024,2477675,2276373,Mumbai,Sold
+VEH0818,Scorpio N,Sedan,Hybrid,2023,587566,1879372,Pune,Sold
+VEH0819,Fortuner,SUV,Hybrid,2025,783473,1415636,Pune,Available
+VEH0820,Scorpio N,Compact SUV,Hybrid,2022,1783326,2190016,Aurangabad,Available
+VEH0821,XUV700,Hatchback,Petrol,2023,2403195,2172730,Nashik,Available
+VEH0822,Harrier,SUV,Diesel,2024,2148406,1048402,Nashik,Available
+VEH0823,XUV700,SUV,Hybrid,2026,1656813,2913248,Nagpur,Available
+VEH0824,Fortuner,Compact SUV,Petrol,2020,2068480,1358019,Nashik,Available
+VEH0825,Nexon,Hatchback,Petrol,2021,1925196,881833,Nagpur,Available
+VEH0826,XUV700,Sedan,Petrol,2022,1846365,2135834,Aurangabad,Available
+VEH0827,Fortuner,Compact SUV,Diesel,2024,1636078,1836968,Nashik,Available
+VEH0828,Thar,Hatchback,Petrol,2025,986598,2360027,Aurangabad,Available
+VEH0829,Innova,SUV,Diesel,2025,849454,2017285,Nashik,Available
+VEH0830,XUV700,Hatchback,Electric,2025,1356051,2121093,Nashik,Reserved
+VEH0831,Thar,SUV,Petrol,2022,2368521,2588022,Aurangabad,Available
+VEH0832,Scorpio N,Compact SUV,Hybrid,2023,1033037,1687288,Pune,Reserved
+VEH0833,Safari,Compact SUV,Petrol,2022,2234719,1381675,Pune,Sold
+VEH0834,Harrier,Luxury,Electric,2025,1084933,836502,Pune,Sold
+VEH0835,Scorpio N,Luxury,Electric,2026,713933,622551,Pune,Sold
+VEH0836,Scorpio N,Luxury,Petrol,2024,1601751,693608,Nashik,Sold
+VEH0837,Fortuner,Compact SUV,Electric,2021,1501720,886539,Mumbai,Available
+VEH0838,Nexon,Sedan,Diesel,2021,1480213,2191620,Aurangabad,Available
+VEH0839,Venue,Compact SUV,Diesel,2022,648395,2944804,Mumbai,Sold
+VEH0840,Innova,Hatchback,Petrol,2025,550762,2653790,Mumbai,Available
+VEH0841,Nexon,Compact SUV,Diesel,2020,1088510,2948379,Nagpur,Sold
+VEH0842,Fortuner,Compact SUV,Diesel,2026,927709,928477,Pune,Available
+VEH0843,Harrier,SUV,Hybrid,2022,1737976,1099755,Nashik,Sold
+VEH0844,Innova,SUV,Petrol,2025,755539,2325282,Pune,Available
+VEH0845,Innova,SUV,Electric,2023,1560789,2463032,Pune,Available
+VEH0846,Fortuner,Compact SUV,Petrol,2021,1121655,1350310,Mumbai,Available
+VEH0847,Creta,Sedan,Diesel,2021,1525336,2824344,Nagpur,Sold
+VEH0848,Scorpio N,Hatchback,Hybrid,2026,2250866,2430455,Pune,Sold
+VEH0849,Safari,Hatchback,Petrol,2021,1707361,1480670,Aurangabad,Available
+VEH0850,Creta,Sedan,Petrol,2020,2180021,1978148,Aurangabad,Sold
+VEH0851,Fortuner,Sedan,Diesel,2025,2302272,2100033,Pune,Available
+VEH0852,Creta,Hatchback,Diesel,2025,1581159,1062176,Mumbai,Available
+VEH0853,Safari,Luxury,Petrol,2026,1153080,838826,Mumbai,Available
+VEH0854,Fortuner,SUV,Diesel,2025,579944,2317354,Nashik,Available
+VEH0855,Fortuner,SUV,Diesel,2026,1570945,1350782,Nagpur,Available
+VEH0856,Innova,Hatchback,Diesel,2025,2251864,1081809,Mumbai,Available
+VEH0857,Creta,Sedan,Diesel,2020,2450852,1834832,Nashik,Sold
+VEH0858,Thar,Luxury,Diesel,2024,1568086,2418182,Aurangabad,Sold
+VEH0859,XUV700,Hatchback,Hybrid,2022,1540444,772905,Aurangabad,Available
+VEH0860,Fortuner,SUV,Diesel,2022,512120,993781,Aurangabad,Available
+VEH0861,Creta,Compact SUV,Electric,2025,1124135,2606260,Pune,Available
+VEH0862,Venue,Sedan,Petrol,2023,1122863,1666978,Nagpur,Available
+VEH0863,Harrier,Compact SUV,Hybrid,2021,1939989,1822493,Nashik,Available
+VEH0864,Venue,Hatchback,Hybrid,2020,1816015,637180,Nagpur,Available
+VEH0865,Creta,SUV,Diesel,2023,1044748,2045675,Pune,Reserved
+VEH0866,Scorpio N,Luxury,Petrol,2023,1039251,1233976,Nashik,Sold
+VEH0867,Scorpio N,Compact SUV,Electric,2025,2412124,2017240,Nashik,Available
+VEH0868,Creta,Luxury,Diesel,2020,1051616,1775711,Mumbai,Available
+VEH0869,Innova,SUV,Petrol,2022,1371061,2851347,Nagpur,Available
+VEH0870,Innova,Compact SUV,Diesel,2021,624034,2231345,Nagpur,Sold
+VEH0871,Fortuner,Luxury,Diesel,2022,2094469,1197726,Mumbai,Available
+VEH0872,Safari,Luxury,Diesel,2023,2445909,1235779,Aurangabad,Available
+VEH0873,XUV700,Compact SUV,Diesel,2021,1724461,957054,Pune,Sold
+VEH0874,Fortuner,SUV,Diesel,2024,1726019,2481986,Nagpur,Available
+VEH0875,Venue,Luxury,Diesel,2023,1132529,1589924,Mumbai,Available
+VEH0876,XUV700,Hatchback,Diesel,2022,1334030,2565629,Nashik,Available
+VEH0877,Venue,Compact SUV,Electric,2022,691848,1703248,Mumbai,Available
+VEH0878,Innova,Sedan,Hybrid,2025,754289,2234685,Aurangabad,Available
+VEH0879,Creta,Sedan,Electric,2022,2407266,669224,Pune,Available
+VEH0880,Safari,SUV,Diesel,2020,1327401,1629922,Aurangabad,Available
+VEH0881,Venue,Hatchback,Diesel,2023,2240848,834745,Nashik,Available
+VEH0882,Innova,Luxury,Electric,2026,669446,2751948,Nashik,Sold
+VEH0883,Safari,Sedan,Electric,2026,2276238,2963319,Nashik,Available
+VEH0884,Fortuner,SUV,Hybrid,2021,562784,2418222,Nashik,Available
+VEH0885,Creta,Hatchback,Electric,2022,1467386,1816383,Mumbai,Sold
+VEH0886,Harrier,Hatchback,Hybrid,2025,1433432,1163506,Nashik,Sold
+VEH0887,Scorpio N,SUV,Diesel,2025,1569850,1529717,Nashik,Sold
+VEH0888,Nexon,SUV,Petrol,2022,2202858,1115729,Mumbai,Available
+VEH0889,Safari,Luxury,Petrol,2020,1320848,1878342,Nashik,Available
+VEH0890,Harrier,SUV,Petrol,2025,717220,1451112,Aurangabad,Sold
+VEH0891,Harrier,Luxury,Petrol,2026,1216358,2683805,Aurangabad,Sold
+VEH0892,Safari,Luxury,Diesel,2021,862578,1679593,Nagpur,Available
+VEH0893,Harrier,Compact SUV,Petrol,2023,743768,954182,Aurangabad,Reserved
+VEH0894,Venue,Hatchback,Electric,2024,2495127,1548494,Pune,Available
+VEH0895,Harrier,Hatchback,Electric,2020,1985148,2905258,Pune,Reserved
+VEH0896,Innova,Hatchback,Petrol,2025,2241070,2642532,Pune,Sold
+VEH0897,XUV700,Compact SUV,Electric,2023,2008834,1546881,Mumbai,Sold
+VEH0898,Venue,Luxury,Hybrid,2024,2386318,2174255,Aurangabad,Reserved
+VEH0899,Harrier,Luxury,Diesel,2022,1535108,1952935,Pune,Sold
+VEH0900,Fortuner,SUV,Petrol,2022,1367190,889258,Nagpur,Available
+VEH0901,Scorpio N,Compact SUV,Petrol,2021,643435,2315818,Mumbai,Available
+VEH0902,Creta,SUV,Diesel,2024,978365,1499574,Nagpur,Available
+VEH0903,Harrier,Compact SUV,Electric,2022,1462067,2368828,Aurangabad,Available
+VEH0904,Thar,SUV,Diesel,2022,1317060,1911147,Nashik,Sold
+VEH0905,Scorpio N,Sedan,Diesel,2026,2052712,2697951,Nagpur,Available
+VEH0906,Fortuner,Hatchback,Electric,2025,1538457,1966379,Nashik,Available
+VEH0907,Innova,Hatchback,Diesel,2021,1618248,2136201,Mumbai,Available
+VEH0908,Harrier,Luxury,Electric,2023,2119110,2179889,Nagpur,Sold
+VEH0909,Innova,Sedan,Electric,2022,1428665,1138769,Nagpur,Available
+VEH0910,Harrier,Hatchback,Diesel,2026,994209,887555,Mumbai,Available
+VEH0911,Nexon,Luxury,Hybrid,2020,1113398,2400830,Mumbai,Available
+VEH0912,XUV700,Sedan,Electric,2020,2034230,1008177,Pune,Sold
+VEH0913,Innova,Hatchback,Diesel,2023,764954,2063559,Aurangabad,Available
+VEH0914,XUV700,SUV,Electric,2024,2263796,1114111,Nagpur,Sold
+VEH0915,Scorpio N,Compact SUV,Hybrid,2021,1756847,1177158,Nagpur,Available
+VEH0916,Nexon,Sedan,Hybrid,2026,1095976,2630594,Mumbai,Available
+VEH0917,Creta,Luxury,Petrol,2025,1351980,2784080,Mumbai,Reserved
+VEH0918,Venue,Sedan,Electric,2026,2266299,2170497,Aurangabad,Available
+VEH0919,XUV700,Luxury,Electric,2020,773306,1334158,Mumbai,Available
+VEH0920,Nexon,Sedan,Diesel,2020,2422866,2565425,Nashik,Available
+VEH0921,XUV700,Luxury,Electric,2023,1097823,1405231,Nashik,Available
+VEH0922,Safari,Hatchback,Petrol,2024,900435,2022771,Nashik,Available
+VEH0923,Fortuner,SUV,Hybrid,2024,1095152,2046053,Nashik,Available
+VEH0924,Creta,Hatchback,Hybrid,2023,2207557,1455434,Aurangabad,Available
+VEH0925,Fortuner,SUV,Petrol,2026,1666947,908697,Nagpur,Available
+VEH0926,Harrier,Hatchback,Electric,2020,2162656,1125403,Nashik,Sold
+VEH0927,XUV700,Hatchback,Electric,2026,1199793,1323486,Mumbai,Sold
+VEH0928,Harrier,Sedan,Petrol,2026,1013214,672908,Nashik,Available
+VEH0929,Thar,Compact SUV,Diesel,2021,2018642,2241973,Aurangabad,Available
+VEH0930,XUV700,Luxury,Hybrid,2020,1281704,2437986,Mumbai,Available
+VEH0931,Nexon,Luxury,Petrol,2024,1614764,971087,Nashik,Available
+VEH0932,Creta,Luxury,Petrol,2025,1734599,609422,Nagpur,Available
+VEH0933,Harrier,SUV,Electric,2026,2416726,2871850,Mumbai,Available
+VEH0934,XUV700,Luxury,Hybrid,2020,1262476,1442606,Mumbai,Available
+VEH0935,Thar,Luxury,Electric,2026,1060846,2138148,Nagpur,Available
+VEH0936,Fortuner,Sedan,Petrol,2021,628938,1050415,Mumbai,Available
+VEH0937,Nexon,Hatchback,Diesel,2022,1695307,2041008,Nashik,Reserved
+VEH0938,Safari,Luxury,Hybrid,2020,2369421,628834,Mumbai,Available
+VEH0939,XUV700,Compact SUV,Petrol,2023,1296867,1148723,Nashik,Sold
+VEH0940,Safari,Luxury,Petrol,2022,1274560,2228661,Nagpur,Sold
+VEH0941,Scorpio N,SUV,Diesel,2026,2100931,1178843,Pune,Available
+VEH0942,Creta,SUV,Petrol,2023,1112082,685350,Nagpur,Available
+VEH0943,XUV700,SUV,Petrol,2023,1380255,614716,Nashik,Available
+VEH0944,Innova,Luxury,Hybrid,2023,1355656,1708837,Aurangabad,Available
+VEH0945,Thar,Sedan,Hybrid,2020,966441,1545032,Nagpur,Available
+VEH0946,Harrier,Compact SUV,Hybrid,2024,1025667,2317780,Aurangabad,Sold
+VEH0947,Innova,Luxury,Electric,2026,1913267,1292019,Aurangabad,Available
+VEH0948,Scorpio N,Sedan,Diesel,2022,2181405,2040352,Nashik,Available
+VEH0949,Creta,Sedan,Hybrid,2021,1969416,2509042,Nashik,Sold
+VEH0950,Fortuner,Luxury,Electric,2024,984716,2477330,Pune,Sold
+VEH0951,Nexon,Luxury,Electric,2026,2292363,1487766,Mumbai,Available
+VEH0952,Safari,Sedan,Diesel,2020,1138922,2312460,Nagpur,Sold
+VEH0953,Scorpio N,Sedan,Diesel,2023,1277867,1155134,Nashik,Available
+VEH0954,Harrier,Sedan,Petrol,2021,2463709,1460075,Nagpur,Available
+VEH0955,Nexon,Luxury,Electric,2026,1868465,2613783,Aurangabad,Available
+VEH0956,Fortuner,Sedan,Hybrid,2022,1469309,1935119,Mumbai,Available
+VEH0957,Harrier,SUV,Diesel,2026,2176779,1330520,Pune,Reserved
+VEH0958,Thar,Luxury,Electric,2024,2062607,2920886,Nagpur,Available
+VEH0959,Safari,SUV,Hybrid,2025,905732,1648278,Mumbai,Available
+VEH0960,Innova,Hatchback,Electric,2024,1234782,723182,Pune,Available
+VEH0961,XUV700,Luxury,Diesel,2026,716915,648591,Nagpur,Available
+VEH0962,Scorpio N,Hatchback,Petrol,2021,2202424,1623671,Mumbai,Available
+VEH0963,XUV700,Sedan,Electric,2026,1704491,684106,Nashik,Available
+VEH0964,Nexon,Sedan,Hybrid,2026,1685560,2250882,Nagpur,Sold
+VEH0965,XUV700,Compact SUV,Diesel,2020,2225450,2625216,Mumbai,Available
+VEH0966,Innova,Sedan,Petrol,2022,718431,764486,Pune,Available
+VEH0967,Venue,Hatchback,Hybrid,2021,2260968,2293696,Mumbai,Available
+VEH0968,Nexon,Sedan,Hybrid,2026,1446301,2427528,Nashik,Available
+VEH0969,Safari,Luxury,Hybrid,2023,1161809,2664921,Nagpur,Available
+VEH0970,Harrier,Sedan,Electric,2022,632797,1335062,Nagpur,Sold
+VEH0971,Safari,Compact SUV,Diesel,2024,1367838,1327468,Nagpur,Reserved
+VEH0972,XUV700,Sedan,Hybrid,2021,1557880,2664618,Nashik,Available
+VEH0973,Creta,Hatchback,Electric,2024,1490562,692508,Pune,Available
+VEH0974,Nexon,Hatchback,Diesel,2026,625555,2215328,Nagpur,Sold
+VEH0975,Harrier,Sedan,Diesel,2024,1955455,1278283,Pune,Available
+VEH0976,Fortuner,Hatchback,Electric,2024,1881040,1764638,Mumbai,Available
+VEH0977,Thar,Hatchback,Electric,2020,2071853,2502453,Pune,Available
+VEH0978,Safari,Compact SUV,Hybrid,2024,968224,2689875,Pune,Sold
+VEH0979,Safari,Luxury,Diesel,2023,1533424,2024241,Nagpur,Available
+VEH0980,Nexon,Compact SUV,Petrol,2023,1643064,1502810,Aurangabad,Sold
+VEH0981,Creta,SUV,Electric,2022,1807066,864814,Aurangabad,Sold
+VEH0982,XUV700,Compact SUV,Diesel,2026,1886311,1947239,Nashik,Available
+VEH0983,XUV700,Sedan,Diesel,2025,1905764,1575315,Nashik,Sold
+VEH0984,Nexon,Luxury,Hybrid,2024,2216612,2800717,Aurangabad,Sold
+VEH0985,Safari,Sedan,Petrol,2024,2360200,785964,Mumbai,Available
+VEH0986,Harrier,SUV,Hybrid,2021,1285890,1836855,Nagpur,Available
+VEH0987,Thar,Luxury,Petrol,2020,2490802,1646094,Nagpur,Available
+VEH0988,Nexon,Hatchback,Petrol,2025,2211382,1888220,Mumbai,Available
+VEH0989,Harrier,Compact SUV,Electric,2022,1930024,1354108,Mumbai,Available
+VEH0990,Harrier,Sedan,Diesel,2025,1422229,1332878,Aurangabad,Available
+VEH0991,Fortuner,SUV,Diesel,2024,1240957,2630871,Nashik,Available
+VEH0992,Innova,Hatchback,Diesel,2021,1006289,1601622,Mumbai,Sold
+VEH0993,Venue,Compact SUV,Petrol,2026,1112495,2236617,Nashik,Available
+VEH0994,Thar,Hatchback,Diesel,2020,2261568,2152053,Pune,Available
+VEH0995,Scorpio N,Compact SUV,Electric,2026,698017,2963304,Nagpur,Available
+VEH0996,Creta,Luxury,Petrol,2022,2146605,2959792,Aurangabad,Available
+VEH0997,Venue,Hatchback,Petrol,2025,1564941,961911,Nagpur,Available
+VEH0998,Fortuner,Hatchback,Petrol,2022,1352224,1646251,Aurangabad,Available
+VEH0999,Thar,Hatchback,Petrol,2024,1220217,885356,Pune,Available
+VEH1000,XUV700,Luxury,Electric,2022,1271769,2124205,Nagpur,Sold
