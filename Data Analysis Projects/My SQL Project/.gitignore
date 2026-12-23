@@ -1,0 +1,29 @@
+# Raw datasets (large CSVs - link Kaggle dataset in README instead)
+*.csv
+*.zip
+data/
+
+# Secrets & local database credentials
+.env
+*.env
+config.ini
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editor & OS junk files
+.vscode/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Logs
+*.log
+
+.Load Data.ipynb
